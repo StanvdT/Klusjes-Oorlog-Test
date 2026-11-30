@@ -2,7 +2,7 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f8fc">
-<title>Klusjes-Oorlog | v0.8.4-beta</title>
+<title>Klusjes-Oorlog | v0.8.6-beta</title>
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 <link rel="apple-touch-icon" href="./icon-192.png">
 <link rel="manifest" href="./manifest.webmanifest">
@@ -738,7 +738,7 @@ html[data-theme="dark"] .howto-intro{background:#293752}
 html[data-theme="dark"] .settings-tabs .btn[aria-selected="false"]{background:#29374d;color:#d0d9f1}
 @media(max-width:530px){.avatar-collection-details>summary{padding:15px 12px}.collection-summary-title{font-size:14px}.collection-summary-note{font-size:11px}.collection-inner{padding:5px 10px 13px}}
 
-/* v0.8.4-beta: gecategoriseerde, inklapbare wedstrijdklusjes */
+/* v0.8.6-beta: gecategoriseerde, inklapbare wedstrijdklusjes */
 .task-list-options{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 16px}
 .task-list-options label{display:flex;flex:1 1 195px;flex-direction:column;gap:5px;font-size:12px;font-weight:700;color:#75829c}
 .task-list-options select{width:100%;min-width:0;padding:10px 11px;border-radius:10px;border:1px solid #c9d3e5;background:#fff;color:#263450;font-size:13px}
@@ -776,7 +776,15 @@ html[data-theme="dark"] .chore-list-details{background:#202e44;border-color:#425
 html[data-theme="dark"] .chore-detail-facts strong{color:#ecf1ff}
 @media(max-width:560px){.chore-list-row{gap:8px;padding:10px 9px}.chore-row-icon{width:29px;height:29px;font-size:16px}.chore-row-info strong{font-size:12px}.chore-row-meta{font-size:10px}.chore-row-points{font-size:11px}.task-list-options{gap:8px}.chore-list-details{padding:11px}}
 
-/* v0.8.4-beta — Side Quests en compact navigatiemenu */
+/* v0.8.6-beta — aparte Side Quest-subpagina's, zoals bij Competities */
+.sidequest-subnav .competition-subtab{min-width:0}
+.sidequest-subnav .sq-tab-count{display:inline-flex;align-items:center;justify-content:center;min-width:19px;height:19px;padding:0 5px;border-radius:12px;background:#e0e7ff;color:#384caa;font-size:11px;font-weight:900}
+.sidequest-subnav .sq-tab-count.hidden{display:none}
+.sidequest-subnav .hub-invitation-badge.hidden{display:none}
+@media(max-width:620px){.sidequest-subnav .competition-subtab{font-size:10px;overflow-wrap:anywhere}.sidequest-subnav .sq-tab-count{font-size:9px;min-width:16px;height:16px}}
+html[data-theme="dark"] .sidequest-subnav .sq-tab-count{background:#5267a7;color:#fff}
+
+/* v0.8.6-beta — Side Quests en compact navigatiemenu */
 @media(max-width:620px){.app-nav{gap:1px}.app-nav .nav-item{font-size:9px;gap:3px;padding:8px 1px}.app-nav .nav-symbol{font-size:19px}}
 .sidequests-page{max-width:980px;margin:auto}.sidequests-page .card{margin-bottom:16px}.sidequest-form-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.sq-list{display:grid;gap:10px;margin-top:12px}.sq-card{padding:15px;border:1px solid #dfe6f3;border-radius:14px;background:#fafbff}.sq-card-top{display:flex;align-items:center;gap:11px}.sq-star{font-size:24px}.sq-card-main{min-width:0;flex:1;display:flex;flex-direction:column;gap:4px}.sq-card-main strong{overflow-wrap:anywhere}.sq-card-main small{color:#6c7890}.sq-points{white-space:nowrap;font-weight:800;color:#3c55b2}.sq-detail{margin-top:12px;border-top:1px solid #e0e6f1;padding-top:12px}.sq-detail p{overflow-wrap:anywhere}.sq-claim{margin-top:12px;width:100%}.sq-details-btn{margin-top:10px}.sidequests-page textarea{width:100%}
 html[data-theme="dark"] .sq-card{background:#202d40;border-color:#41516d}html[data-theme="dark"] .sq-card-main small{color:#bac9df}html[data-theme="dark"] .sq-points{color:#acb9ff}html[data-theme="dark"] .sq-detail{border-color:#41516d}
@@ -794,7 +802,7 @@ html[data-theme="dark"] .sq-card{background:#202d40;border-color:#41516d}html[da
 <button type="button" data-nav="account" class="nav-item"><span class="nav-symbol">♙</span><span>Account</span></button>
 </nav>
 
-<section id="settings-panel" class="card settings-panel hidden" aria-label="Instellingen"><div class="settings-head"><h2 class="section-title" style="margin:0">Instellingen</h2><button class="btn secondary small" id="settings-close" type="button">Sluiten</button></div><div class="settings-tabs" role="tablist" aria-label="Instellingen"><button id="settings-changelog-tab" class="btn small" type="button" role="tab" aria-selected="true" aria-controls="settings-changelog-view">📝 Changelog</button><button id="settings-howto-tab" class="btn secondary small" type="button" role="tab" aria-selected="false" aria-controls="settings-howto-view">🎮 How to play</button></div><div id="settings-changelog-view" role="tabpanel" aria-labelledby="settings-changelog-tab"><p class="hint" style="margin-top:14px">Huidige versie: <strong class="version-text" id="settings-version">v0.8.4-beta</strong> · Beta-testversie</p><h3 class="section-title" style="margin:18px 0 6px">Wat is er nieuw?</h3><ul class="settings-changelog" id="changelog-list"></ul><button id="changelog-more" class="btn secondary small settings-expand" type="button" aria-expanded="false" aria-controls="changelog-list">Alle eerdere versies bekijken</button></div><div id="settings-howto-view" class="hidden" role="tabpanel" aria-labelledby="settings-howto-tab"><div class="howto-intro"><strong>⚔️ Welkom bij Klusjes-Oorlog!</strong><p>Maak van de dagelijkse klusjes een vriendelijke competitie. Kies je opdrachten, verdien punten en ontgrendel badges en Stofmonster-avatars.</p></div><div class="howto-steps">
+<section id="settings-panel" class="card settings-panel hidden" aria-label="Instellingen"><div class="settings-head"><h2 class="section-title" style="margin:0">Instellingen</h2><button class="btn secondary small" id="settings-close" type="button">Sluiten</button></div><div class="settings-tabs" role="tablist" aria-label="Instellingen"><button id="settings-changelog-tab" class="btn small" type="button" role="tab" aria-selected="true" aria-controls="settings-changelog-view">📝 Changelog</button><button id="settings-howto-tab" class="btn secondary small" type="button" role="tab" aria-selected="false" aria-controls="settings-howto-view">🎮 How to play</button></div><div id="settings-changelog-view" role="tabpanel" aria-labelledby="settings-changelog-tab"><p class="hint" style="margin-top:14px">Huidige versie: <strong class="version-text" id="settings-version">v0.8.6-beta</strong> · Beta-testversie</p><h3 class="section-title" style="margin:18px 0 6px">Wat is er nieuw?</h3><ul class="settings-changelog" id="changelog-list"></ul><button id="changelog-more" class="btn secondary small settings-expand" type="button" aria-expanded="false" aria-controls="changelog-list">Alle eerdere versies bekijken</button></div><div id="settings-howto-view" class="hidden" role="tabpanel" aria-labelledby="settings-howto-tab"><div class="howto-intro"><strong>⚔️ Welkom bij Klusjes-Oorlog!</strong><p>Maak van de dagelijkse klusjes een vriendelijke competitie. Kies je opdrachten, verdien punten en ontgrendel badges en Stofmonster-avatars.</p></div><div class="howto-steps">
 <details open><summary>1. 🏁 Start een wedstrijd</summary><p>Ga naar <strong>Competities → Nieuwe match</strong>. Zoek de gebruikersnaam van je tegenstander, kies een looptijd van 1, 3, 7, 14 of 30 dagen en verstuur de uitnodiging. De wedstrijd start wanneer je tegenstander accepteert.</p></details>
 <details><summary>2. 🧹 Kies jullie klusjes</summary><p>Met <strong>Standaard</strong> speel je met de algemene klusjes. Bij <strong>Gepersonaliseerd</strong> kies je zelf taken uit de uitgebreide catalogus; zoeken en filteren kan per categorie. Beide spelers krijgen dezelfde geselecteerde klusjes en basispunten.</p></details>
 <details><summary>3. ⚡ Verdien punten</summary><p>Open de wedstrijd en ga naar <strong>Pak je punten</strong>. Open een klusje in de gecategoriseerde lijst en bevestig de voltooiing in het uitklapgedeelte. De punten tellen direct mee voor jouw score. De speler met de meeste punten aan het einde wint; bij een gelijke stand is het gelijkspel.</p></details>
@@ -818,16 +826,22 @@ html[data-theme="dark"] .sq-card{background:#202d40;border-color:#41516d}html[da
 
 <section id="sidequests-panel" class="hidden sidequests-page" aria-label="Side Quests">
  <div class="hub-hero"><div><span class="home-eyebrow">EENMALIGE MISSIES</span><h2 class="title">✨ Side Quests</h2><p>Maak samen bijzondere klussen af. De opdracht blijft bestaan tussen competities.</p></div><span class="hub-hero-icon" aria-hidden="true">✨</span></div>
- <section class="card section-space"><h3 class="section-title">Nieuwe Side Quest</h3><form id="sidequest-form">
+ <div class="competition-subnav sidequest-subnav" role="tablist" aria-label="Side Quests onderdelen">
+  <button class="competition-subtab active" type="button" data-sq-subpage="active" role="tab" aria-controls="sq-view-active" aria-selected="true">✨ <span>Actief</span><span id="sq-active-tab-count" class="sq-tab-count hidden">0</span></button>
+  <button class="competition-subtab" type="button" data-sq-subpage="new" role="tab" aria-controls="sq-view-new" aria-selected="false">➕ <span>Nieuwe quest</span></button>
+  <button class="competition-subtab" type="button" data-sq-subpage="invites" role="tab" aria-controls="sq-view-invites" aria-selected="false">✉️ <span>Uitnodigingen</span><span id="sq-tab-invite-badge" class="hub-invitation-badge hidden">0</span></button>
+  <button class="competition-subtab" type="button" data-sq-subpage="history" role="tab" aria-controls="sq-view-history" aria-selected="false">🕘 <span>Geschiedenis</span></button>
+ </div>
+ <section id="sq-view-active" class="card section-space" role="tabpanel"><h3 class="section-title">Actieve Side Quests</h3><p class="hint">Goedgekeurde quests blijven tussen competities bestaan. Voltooien kan tijdens een actieve wedstrijd met de betreffende speler.</p><div id="sq-active" class="sq-list"></div></section>
+ <section id="sq-view-new" class="card section-space hidden" role="tabpanel"><h3 class="section-title">Nieuwe Side Quest</h3><form id="sidequest-form">
   <div class="field"><label for="sq-name">Naam van de opdracht</label><input id="sq-name" maxlength="90" minlength="3" placeholder="Bijvoorbeeld: schuur opruimen" required></div>
   <div class="field"><label for="sq-description">Omschrijving (optioneel)</label><textarea id="sq-description" maxlength="1000" rows="2" placeholder="Wat moet er gebeuren?"></textarea></div>
   <div class="grid sidequest-form-grid"><div class="field"><label for="sq-category">Categorie</label><select id="sq-category"></select></div><div class="field"><label for="sq-points">Punten (1–1000)</label><input id="sq-points" type="number" min="1" max="1000" step="1" value="100" required></div></div>
-  <div class="field"><label for="sq-player">Delen met speler</label><input id="sq-player" maxlength="20" list="sq-player-results" placeholder="Gebruikersnaam" autocomplete="off" required><datalist id="sq-player-results"></datalist></div>
+  <div class="field"><label for="sq-player">Delen met speler</label><input id="sq-player" maxlength="20" placeholder="Zoek een speler..." autocomplete="off" aria-autocomplete="list" aria-controls="sq-player-suggestions" aria-expanded="false" aria-haspopup="listbox" role="combobox" required><div id="sq-player-suggestions" class="player-suggestions hidden" role="listbox" aria-label="Beschikbare spelers voor Side Quests"></div><span class="hint" id="sq-player-help">Klik op het veld om beschikbare spelers te bekijken.</span></div>
   <button class="btn" type="submit">✨ Uitnodiging versturen</button>
  </form><p class="hint">De ander moet eerst akkoord gaan. Daarna staat de Side Quest klaar in jullie competities. De punten zijn vanaf goedkeuring vastgelegd.</p></section>
- <section class="card section-space"><div class="space"><h3 class="section-title">Uitnodigingen</h3><span id="sq-pending-count" class="pill">0</span></div><div id="sq-invitations" class="sq-list"></div></section>
- <section class="card section-space"><h3 class="section-title">Actieve Side Quests</h3><div id="sq-active" class="sq-list"></div></section>
- <section class="card section-space"><h3 class="section-title">Voltooid en afgewezen</h3><div id="sq-history" class="sq-list"></div></section>
+ <section id="sq-view-invites" class="card section-space hidden" role="tabpanel"><div class="space"><h3 class="section-title">Uitnodigingen</h3><span id="sq-pending-count" class="pill">0</span></div><div id="sq-invitations" class="sq-list"></div></section>
+ <section id="sq-view-history" class="card section-space hidden" role="tabpanel"><h3 class="section-title">Voltooid en afgewezen</h3><div id="sq-history" class="sq-list"></div></section>
 </section>
 
 <section id="leaderboard-panel" class="card leaderboard-panel hidden" aria-label="Openbaar leaderboard">
@@ -910,13 +924,25 @@ html[data-theme="dark"] .sq-card{background:#202d40;border-color:#41516d}html[da
 
 <section class="section-space home-social-area" id="hub-new-game" aria-label="Nieuwe match"><div class="home-section-heading"><div><span class="home-eyebrow">SAMEN SPELEN</span><h3 class="section-title">Start een nieuwe strijd</h3></div></div><div class="grid home-social-grid"><section class="card"><h3 class="section-title">Vriend uitdagen</h3><form id="challenge-form"><div class="field"><label for="challenge-name">Gebruikersnaam van je vriend</label><input aria-autocomplete="list" aria-controls="challenge-suggestions" aria-expanded="false" aria-haspopup="listbox" autocomplete="off" id="challenge-name" maxlength="20" placeholder="Zoek een speler..." required="" role="combobox"/><div aria-label="Beschikbare spelers" class="player-suggestions hidden" id="challenge-suggestions" role="listbox"></div><span class="hint" id="challenge-search-help">Klik op het veld om beschikbare spelers te bekijken.</span></div><div class="field"><label for="challenge-duration">Duur van de competitie</label><select id="challenge-duration"><option value="1">1 dag</option><option value="3">3 dagen</option><option selected="" value="7">7 dagen</option><option value="14">14 dagen</option><option value="30">30 dagen</option></select></div><div class="field"><label for="challenge-profile">Klusjesprofiel</label><select id="challenge-profile"><option value="standaard">Standaard — algemene klusjes</option><option value="gepersonaliseerd">Gepersonaliseerd — zelf kiezen</option></select></div><div class="hidden" id="challenge-custom"><div class="selection-tools"><button class="btn secondary small" id="challenge-all" type="button">Alles selecteren</button><button class="btn secondary small" id="challenge-none" type="button">Alles wissen</button><span class="hint" id="challenge-count">0 geselecteerd</span></div><div class="picker-filters"><input id="challenge-task-search" type="search" placeholder="Zoek een klusje…" aria-label="Zoek klusjes"><select id="challenge-task-category" aria-label="Filter op categorie"></select></div><div aria-label="Klusjes voor nieuwe competitie" class="task-picker" id="challenge-task-list"></div></div><p class="profile-summary" id="challenge-profile-summary">De algemene standaardklusjes worden gebruikt.</p><button class="btn" type="submit">Uitnodiging versturen</button></form><p class="hint">Je vriend moet eerst een account aanmaken en je uitdaging accepteren.</p></section></div></section><section class="section-space home-social-area" id="hub-invites" aria-label="Uitnodigingen"><div class="home-section-heading"><div><span class="home-eyebrow">JE UITNODIGINGEN</span><h3 class="section-title">Uitnodigingen beheren</h3></div></div><div class="grid home-social-grid"><section class="card"><h3 class="section-title">Ontvangen uitnodigingen</h3><div class="empty" id="invitations">Nog geen uitnodigingen</div></section></div><section class="section-space pending-invitations-section hidden" id="outgoing-invitations-section" aria-label="Verzonden uitnodigingen"><div class="space hub-section-heading"><h3 class="section-title">⏳ Wacht op reactie</h3><span class="pill" id="outgoing-invitation-count">0 verzonden</span></div><div id="outgoing-invitations" class="pending-invitation-list"></div></section></section>
 <section class="section-space home-history-area" id="hub-history"><div class="space" style="margin-bottom:15px"><h3 class="section-title" style="margin:0">Competitiegeschiedenis</h3><span class="pill">Eindstanden</span></div><div class="grid" id="history"><div class="empty">Nog geen afgelopen competities.</div></div></section></div>
-</section></main><footer class="footer">Klusjes-Oorlog · Samen wordt opruimen een spel · <span class="version-text" id="footer-version">v0.8.4-beta</span></footer>
+</section></main><footer class="footer">Klusjes-Oorlog · Samen wordt opruimen een spel · <span class="version-text" id="footer-version">v0.8.6-beta</span></footer>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script>
 'use strict';
-const APP_VERSION='v0.8.4-beta';
+const APP_VERSION='v0.8.6-beta';
 const CHANGELOG=[
+ {version:'v0.8.6-beta',date:'30 november 2026',changes:[
+  'Side Quests: bij Delen met speler verschijnt nu automatisch een doorzoekbare gebruikerslijst, zoals bij Nieuwe match.',
+  'Alleen actieve spelers kunnen worden geselecteerd; de lijst ondersteunt klikken, toetsenbord en mobiel.',
+  'Inactieve accounts verdwijnen nu ook uit de maandelijkse en algemene ranglijst; hun punten, XP en badges blijven bewaard.',
+  'Een kleine SQL-uitbreiding levert uitsluitend openbare namen van actieve spelers aan de ranglijst.'
+ ]},
+ {version:'v0.8.5-beta',date:'30 november 2026',changes:[
+  'Side Quests zijn ingedeeld in overzichtelijke tabbladen: Actief, Nieuwe quest, Uitnodigingen en Geschiedenis.',
+  'Een badge op Uitnodigingen toont het aantal openstaande ontvangen Side Quests.',
+  'Na een uitnodiging versturen of beantwoorden wordt automatisch het relevante tabblad geopend.',
+  'Geen databasewijzigingen: Side Quests, punten en reset/herstel blijven hetzelfde.'
+ ]},
  {version:'v0.8.4-beta',date:'30 november 2026',changes:[
   'Side Quests: maak een eenmalige opdracht met categorie, punten en een tegenstander; de andere speler moet deze eerst goedkeuren.',
   'Side Quests blijven bestaan tussen wedstrijden en mogen slechts éénmaal in een actieve competitie met die speler worden afgerond.',
@@ -1233,7 +1259,7 @@ function navigate(view){
  if(!account)show('settings-panel',false);
  leaderboardShown=leaderboard;if(!leaderboard)leaderboardRequest++;
  show('leaderboard-panel',leaderboard);
- show('sidequests-panel',sidequests);if(sidequests&&state.user)loadSideQuests().catch(e=>msg(errorText(e)));
+ show('sidequests-panel',sidequests);if(sidequests&&state.user){setSideQuestSubpage('active');loadSideQuests().catch(e=>msg(errorText(e)));}
  achievementOpen=badges;if(!badges)achievementRequest++;
  show('achievements-panel',badges);
  if(leaderboard)refreshLeaderboard();
@@ -1243,6 +1269,22 @@ function navigate(view){
  document.querySelectorAll('[data-nav]').forEach(b=>{const active=b.dataset.nav===(admin?'account':view);b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
  window.scrollTo({top:0,behavior:'instant'});
 }
+
+// v0.8.5 — dezelfde tabnavigatie als Competities, zonder nieuwe serveraanroepen.
+let sideQuestSubpage='active';
+function setSideQuestSubpage(page){
+ const allowed=['active','new','invites','history'];
+ if(!allowed.includes(page))page='active';
+ sideQuestSubpage=page;
+ for(const name of allowed)show('sq-view-'+name,page===name);
+ document.querySelectorAll('[data-sq-subpage]').forEach(button=>{
+  const active=button.dataset.sqSubpage===page;
+  button.classList.toggle('active',active);
+  button.setAttribute('aria-selected',String(active));
+  button.tabIndex=active?0:-1;
+ });
+}
+document.querySelectorAll('[data-sq-subpage]').forEach(button=>button.addEventListener('click',()=>setSideQuestSubpage(button.dataset.sqSubpage)));
 
 // v0.8.4 — Side Quests. De server bepaalt toegangsrechten, eenmaligheid en punten.
 function sideQuestsForCompetition(){
@@ -1271,9 +1313,11 @@ function renderSideQuests(){
  const invites=quests.filter(q=>q.status==='uitnodiging');
  const incoming=invites.filter(q=>q.ontvanger===state.user?.id);
  el('sq-pending-count').textContent=incoming.length+' ontvangen';
+ const inviteBadge=el('sq-tab-invite-badge');inviteBadge.textContent=incoming.length;show('sq-tab-invite-badge',incoming.length>0);
  const nav=el('sidequest-nav-count');nav.textContent=incoming.length;show('sidequest-nav-count',!!incoming.length);
  el('sq-invitations').innerHTML=invites.length?invites.map(q=>sideQuestMarkup(q)).join(''):'<p class="hint">Geen Side Quest-uitnodigingen.</p>';
  const active=quests.filter(q=>q.status==='actief');
+ el('sq-active-tab-count').textContent=active.length;show('sq-active-tab-count',active.length>0);
  el('sq-active').innerHTML=active.length?active.map(q=>sideQuestMarkup(q)).join(''):'<p class="hint">Nog geen actieve Side Quests.</p>';
  const history=quests.filter(q=>q.status==='voltooid'||q.status==='geweigerd');
  el('sq-history').innerHTML=history.length?history.map(q=>sideQuestMarkup(q)).join(''):'<p class="hint">Nog geen afgeronde Side Quests.</p>';
@@ -1298,24 +1342,91 @@ el('sidequest-form').addEventListener('submit',async e=>{
    p_naam:el('sq-name').value.trim(),p_omschrijving:el('sq-description').value.trim(),
    p_categorie:el('sq-category').value,p_punten:Number(el('sq-points').value),p_gebruikersnaam:el('sq-player').value.trim().toLowerCase()
   });if(error)throw error;
-  el('sidequest-form').reset();await loadSideQuests();msg('Side Quest-uitnodiging verstuurd!','success');
+  el('sidequest-form').reset();resetSqPlayerSearch();await loadSideQuests();setSideQuestSubpage('invites');msg('Side Quest-uitnodiging verstuurd!','success');
  });
 });
-let sqSearchTimer;
-el('sq-player').addEventListener('input',()=>{
+// v0.8.6: dezelfde doordachte gebruikerszoeker als bij Nieuwe match.
+// Alleen actieve spelers worden opgehaald via de bestaande beveiligde RPC.
+const sqPlayerInput=el('sq-player');
+const sqPlayerSuggestions=el('sq-player-suggestions');
+const sqPlayerHelp=el('sq-player-help');
+let sqSearchTimer=null,sqSearchRequest=0,sqPlayerResults=[],sqPlayerActive=-1,sqSelectedPlayer='';
+function closeSqPlayerSuggestions(){
+ sqPlayerSuggestions.classList.add('hidden');
+ sqPlayerInput.setAttribute('aria-expanded','false');
+ sqPlayerInput.removeAttribute('aria-activedescendant');
+ sqPlayerActive=-1;
+}
+function renderSqPlayerSuggestions(message=''){
+ if(message){sqPlayerSuggestions.innerHTML='<div class="player-list-message">'+safe(message)+'</div>';}
+ else{
+  sqPlayerSuggestions.innerHTML=sqPlayerResults.map((name,i)=>
+   '<button class="player-option'+(i===sqPlayerActive?' active':'')+'" id="sq-player-option-'+i+'" type="button" role="option" aria-selected="'+(i===sqPlayerActive)+'" data-sq-player-index="'+i+'"><span class="player-avatar">'+safe(name.charAt(0).toUpperCase())+'</span><span>@'+safe(name)+'</span></button>'
+  ).join('');
+ }
+ sqPlayerSuggestions.classList.remove('hidden');
+ sqPlayerInput.setAttribute('aria-expanded','true');
+ if(sqPlayerActive>=0)sqPlayerInput.setAttribute('aria-activedescendant','sq-player-option-'+sqPlayerActive);
+ else sqPlayerInput.removeAttribute('aria-activedescendant');
+}
+function selectSqPlayer(name){
+ sqSelectedPlayer=name;
+ sqPlayerInput.value=name;
+ sqPlayerHelp.textContent='Geselecteerd: @'+name;
+ closeSqPlayerSuggestions();
+}
+function resetSqPlayerSearch(){
  clearTimeout(sqSearchTimer);
- sqSearchTimer=setTimeout(async()=>{
-  const term=el('sq-player').value.trim().toLowerCase();if(!term||!client)return;
-  try{const {data,error}=await client.rpc('zoek_spelers',{p_zoekterm:term});if(error)throw error;
-   el('sq-player-results').innerHTML=(data||[]).map(v=>`<option value="${safe(v.gebruikersnaam)}"></option>`).join('');
-  }catch(e){console.warn('Spelers zoeken mislukt:',e);}
- },250);
+ ++sqSearchRequest;
+ sqSelectedPlayer='';sqPlayerResults=[];
+ sqPlayerHelp.textContent='Klik op het veld om beschikbare spelers te bekijken.';
+ closeSqPlayerSuggestions();
+}
+async function searchSqPlayers(){
+ if(!state.user||!client){closeSqPlayerSuggestions();return;}
+ const request=++sqSearchRequest;
+ const term=sqPlayerInput.value.trim().toLowerCase();
+ const {data,error}=await client.rpc('zoek_actieve_spelers',{p_zoekterm:term});
+ if(request!==sqSearchRequest||document.activeElement!==sqPlayerInput)return;
+ if(error){sqPlayerResults=[];renderSqPlayerSuggestions('Spelers ophalen mislukt.');return;}
+ sqPlayerResults=(data||[]).map(item=>item.gebruikersnaam).filter(Boolean);
+ sqPlayerActive=-1;
+ renderSqPlayerSuggestions(sqPlayerResults.length?'':'Geen gebruikers gevonden.');
+}
+function scheduleSqPlayerSearch(){
+ sqSelectedPlayer='';sqPlayerHelp.textContent='Selecteer een speler uit de lijst.';
+ clearTimeout(sqSearchTimer);
+ const request=++sqSearchRequest;
+ sqSearchTimer=setTimeout(()=>{
+  if(request===sqSearchRequest)searchSqPlayers().catch(()=>renderSqPlayerSuggestions('Spelers ophalen mislukt.'));
+ },180);
+}
+sqPlayerInput.addEventListener('focus',scheduleSqPlayerSearch);
+sqPlayerInput.addEventListener('input',scheduleSqPlayerSearch);
+sqPlayerSuggestions.addEventListener('pointerdown',event=>{
+ const option=event.target.closest('[data-sq-player-index]');if(!option)return;
+ event.preventDefault();
+ const name=sqPlayerResults[Number(option.dataset.sqPlayerIndex)];
+ if(name)selectSqPlayer(name);
+});
+sqPlayerInput.addEventListener('keydown',event=>{
+ if(event.key==='Escape'){closeSqPlayerSuggestions();return;}
+ if(sqPlayerSuggestions.classList.contains('hidden')||!sqPlayerResults.length)return;
+ if(event.key==='ArrowDown'||event.key==='ArrowUp'){
+  event.preventDefault();
+  sqPlayerActive=event.key==='ArrowDown'?(sqPlayerActive+1)%sqPlayerResults.length:(sqPlayerActive-1+sqPlayerResults.length)%sqPlayerResults.length;
+  renderSqPlayerSuggestions();
+ }
+ if(event.key==='Enter'&&sqPlayerActive>=0){event.preventDefault();selectSqPlayer(sqPlayerResults[sqPlayerActive]);}
+});
+document.addEventListener('pointerdown',event=>{
+ if(event.target!==sqPlayerInput&&!sqPlayerSuggestions.contains(event.target))closeSqPlayerSuggestions();
 });
 async function handleSideQuestAction(event){
  const expand=event.target.closest('[data-sq-expand]');
  if(expand){state.expandedSideQuest=state.expandedSideQuest===expand.dataset.sqExpand?null:expand.dataset.sqExpand;renderTaskTiles();return;}
  const reply=event.target.closest('[data-sq-reply]');
- if(reply){await withButton(reply,async()=>{const {error}=await client.rpc('side_quest_beantwoorden',{p_id:reply.dataset.sqReply,p_accepteren:reply.dataset.sqAccept==='true'});if(error)throw error;await loadSideQuests();msg('Side Quest-uitnodiging verwerkt.','success');});return;}
+ if(reply){await withButton(reply,async()=>{const {error}=await client.rpc('side_quest_beantwoorden',{p_id:reply.dataset.sqReply,p_accepteren:reply.dataset.sqAccept==='true'});if(error)throw error;await loadSideQuests();setSideQuestSubpage(reply.dataset.sqAccept==='true'?'active':'history');msg('Side Quest-uitnodiging verwerkt.','success');});return;}
  const claim=event.target.closest('[data-sq-claim]');
  if(claim){if(!state.selected||!sideQuestCanComplete(state.sideQuests.find(q=>q.id===claim.dataset.sqClaim)))return;
   await withButton(claim,async()=>{const {error}=await client.rpc('side_quest_voltooien',{p_id:claim.dataset.sqClaim,p_competitie_id:state.selected});if(error)throw error;
@@ -1622,14 +1733,17 @@ async function refreshLeaderboard(){
   results.innerHTML='<div class="loading">Ranglijst laden...</div>';
   el('leaderboard-period-info').textContent=period==='maand'?`Periode: ${leaderboardMonthLabel()}`:'Periode: alle beschikbare gegevens';
   try{
-    const [choresResult,competitionsResult,levelsResult]=await Promise.all([
+    const [choresResult,competitionsResult,levelsResult,activeResult]=await Promise.all([
       client.rpc('leaderboard_klusjes',{p_periode:period}),
       client.rpc('leaderboard_competities',{p_periode:period}),
-      client.rpc('publieke_speler_levels')
+      client.rpc('publieke_speler_levels'),
+      client.rpc('publieke_actieve_spelers')
     ]);
     if(choresResult.error)throw choresResult.error;
     if(competitionsResult.error)throw competitionsResult.error;
+    if(activeResult.error)throw Error('Actieve spelers konden niet worden gecontroleerd: '+activeResult.error.message);
     if(request!==leaderboardRequest||!leaderboardShown)return;
+    const actieveSpelers=new Set((activeResult.data||[]).map(row=>String(row.gebruikersnaam||'').toLowerCase()));
     const players=new Map();
     for(const row of (choresResult.data||[])){
       const name=String(row.gebruikersnaam||'');if(!name)continue;
@@ -1650,7 +1764,7 @@ async function refreshLeaderboard(){
       p.avatar_level=Math.max(1,Math.min(p.level,Number(entry.avatar_level)||1));
       players.set(name,p);
     }
-    leaderboardState.players=[...players.values()].map(p=>({...p,level:p.level||1,xp:p.xp||0,avatar_level:p.avatar_level||1}));
+    leaderboardState.players=[...players.values()].filter(p=>actieveSpelers.has(p.name.toLowerCase())).map(p=>({...p,level:p.level||1,xp:p.xp||0,avatar_level:p.avatar_level||1}));
     renderLeaderboardTable();
   }catch(err){if(request===leaderboardRequest)results.innerHTML='<div class="empty">Ranglijst laden mislukt: '+safe(errorText(err))+'</div>';}
 }
