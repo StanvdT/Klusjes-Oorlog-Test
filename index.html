@@ -2,14 +2,14 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f8fc">
-<title>Klusjes-Oorlog | v0.7.18-alpha</title>
+<title>Klusjes-Oorlog | v0.8.4-beta</title>
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 <link rel="apple-touch-icon" href="./icon-192.png">
 <link rel="manifest" href="./manifest.webmanifest">
 <style>
 :root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#202b43;background:#f6f8fc}*{box-sizing:border-box}body{margin:0}button,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.5;cursor:wait}a{color:#5668d6}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a6b6ff;outline-offset:2px}.wrap{max-width:1060px;margin:0 auto;padding:26px 18px 66px}.top{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:30px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:11px}.logo{background:#5667d9;color:#fff;font-weight:800;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;box-shadow:0 6px 22px #5667d933}.brand h1{font-size:20px;letter-spacing:-.5px;margin:0}.muted,small{color:#8792a5}.brand small{font-size:12px}.badge{padding:7px 12px;background:#e9edff;color:#5667c9;border-radius:20px;font-size:12px;font-weight:750}.btn{border:0;border-radius:11px;padding:11px 16px;background:#5667d9;color:white;font-weight:700;transition:.15s}.btn:hover:not(:disabled){background:#4354c4}.btn.secondary{background:#f0f2fb;color:#445171}.btn.secondary:hover:not(:disabled){background:#e4e8f5}.btn.danger{background:#fff0f0;color:#b93e4a}.btn.small{padding:8px 12px;font-size:13px}.card{background:white;border:1px solid #e7ebf2;border-radius:19px;padding:23px;box-shadow:0 5px 24px #222b4106}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.stack{display:grid;gap:17px}.space{display:flex;align-items:center;justify-content:space-between;gap:12px}.title{font-size:28px;letter-spacing:-1px;margin:0 0 5px}.subtitle{margin:0 0 23px;color:#8390a3}.section-title{font-size:17px;font-weight:800;margin:0 0 15px}.field{display:grid;gap:6px;margin-bottom:14px}.field label{font-size:13px;font-weight:700;color:#58647b}.field input,.field select{border:1px solid #dfe4ef;border-radius:11px;padding:12px 13px;width:100%;background:#fff;color:#253047}.field input:focus,.field select:focus{border-color:#5667d9;outline:none;box-shadow:0 0 0 3px #5667d91d}.hint{font-size:12px;color:#8894a5;line-height:1.6}.auth{max-width:460px;margin:36px auto}.tabs{display:flex;background:#eff2fa;padding:5px;gap:5px;border-radius:12px;margin-bottom:22px}.tabs button{flex:1;padding:10px;border:0;border-radius:9px;background:transparent;color:#79859a;font-weight:700}.tabs button.active{background:white;color:#4454c9;box-shadow:0 2px 9px #242b3910}.message{display:none;margin-bottom:18px;padding:12px 14px;border-radius:12px;background:#fff4e5;color:#875416;font-size:14px;line-height:1.5}.message.error{background:#fff0f0;color:#9d2b41}.message.success{background:#eaf8f0;color:#20674c}.message.show{display:block}.vs{border-radius:15px;background:#f7f8fc;padding:19px;display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;text-align:center}.vs strong{display:block;font-size:29px;letter-spacing:-1px}.vs span{color:#8894a6;font-size:12px}.vs b{color:#a5aec0}.row{display:flex;align-items:center;justify-content:space-between;padding:13px 0;border-bottom:1px solid #eef0f5;gap:12px}.row:last-child{border-bottom:0;padding-bottom:0}.row:first-child{padding-top:0}.row p{margin:4px 0 0;font-size:12px;color:#909bad}.points{color:#5667d9;font-weight:800;white-space:nowrap}.actions{display:flex;gap:8px;flex-wrap:wrap}.empty{padding:25px 15px;background:#f8f9fc;border-radius:12px;text-align:center;color:#8993a5;line-height:1.6;font-size:14px}.round{width:39px;height:39px;border-radius:12px;background:#edf0ff;color:#5565cf;font-weight:800;display:grid;place-items:center;flex-shrink:0}.profile{display:flex;align-items:center;gap:10px}.profile strong{font-size:14px}.loading{margin:30px 0;text-align:center;color:#8893a7}.hidden{display:none!important}.pill{font-size:11px;background:#f0f2f8;color:#627089;padding:5px 8px;border-radius:99px;font-weight:700}.section-space{margin-top:25px}.footer{text-align:center;margin-top:35px;color:#9aa4b4;font-size:12px}.choose{display:flex;gap:8px;align-items:center;flex-wrap:wrap}select{padding:11px 12px;border:1px solid #dfe4ef;border-radius:11px;background:white;color:#253047;max-width:100%;flex:1;min-width:160px}.notice{font-size:13px;color:#8290a3;line-height:1.6}.divider{height:1px;background:#eff1f6;margin:17px 0}@media(max-width:690px){.wrap{padding:19px 13px 40px}.grid{grid-template-columns:1fr}.card{padding:18px}.title{font-size:23px}.top{margin-bottom:23px}.vs strong{font-size:24px}.btn{padding:10px 12px}.actions{justify-content:flex-end}}
 
-.admin-table{width:100%;border-collapse:collapse}.admin-table th{text-align:left;font-size:12px;color:#8290a4;padding:12px 9px;border-bottom:1px solid #e6ebf3}.admin-table td{padding:12px 9px;border-bottom:1px solid #eef1f6;font-size:13px}.admin-table tr:last-child td{border-bottom:0}.admin-table .btn{white-space:nowrap}.admin-form-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}.admin-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.admin-status{font-size:12px;padding:4px 7px;border-radius:8px;background:#e8f6ee;color:#20764b;font-weight:700}.admin-status.off{background:#fff0e8;color:#95512c}.admin-scroll{overflow:auto}@media(max-width:690px){.admin-form-grid{grid-template-columns:1fr}.admin-table th,.admin-table td{padding:9px 6px}}
+.admin-table{width:100%;border-collapse:collapse}.admin-table th{text-align:left;font-size:12px;color:#8290a4;padding:12px 9px;border-bottom:1px solid #e6ebf3}.admin-table td{padding:12px 9px;border-bottom:1px solid #eef1f6;font-size:13px}.admin-table tr:last-child td{border-bottom:0}.admin-table .btn{white-space:nowrap}.admin-form-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}.admin-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.admin-status{font-size:12px;padding:4px 7px;border-radius:8px;background:#e8f6ee;color:#20764b;font-weight:700}.admin-status.off{background:#fff0e8;color:#95512c}.admin-scroll{overflow:auto}.admin-inline-row>td{padding:12px !important;background:rgba(88,108,183,.08);border-bottom:2px solid rgba(102,125,218,.5) !important}.admin-inline-row #admin-editor-shell{padding:12px;border:1px solid rgba(115,137,219,.35);border-radius:14px;min-width:0}.admin-inline-row .divider{display:none}.admin-row-active>td{background:rgba(88,108,183,.1)}.admin-inline-row .admin-form-grid{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:690px){.admin-inline-row .admin-form-grid{grid-template-columns:1fr}}@media(max-width:690px){.admin-form-grid{grid-template-columns:1fr}.admin-table th,.admin-table td{padding:9px 6px}}
 
 .countdown-box{border-radius:14px;background:#f0f3ff;padding:16px;margin-bottom:16px;text-align:center}.countdown-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px auto;max-width:430px}.countdown-unit{background:white;border-radius:10px;padding:10px 4px}.countdown-unit strong{display:block;font-size:clamp(19px,4vw,29px);font-variant-numeric:tabular-nums;color:#4454be}.countdown-unit span{font-size:11px;color:#7f8ba3}.countdown-label{color:#65738c;font-size:12px;font-weight:750}.cooldown-note{margin-top:12px;font-size:13px;color:#64738d}.cooldown-note.waiting{color:#9a6330}.end-banner{background:#eaf8f0;color:#1d674a;border-radius:12px;padding:15px;margin:12px 0;font-weight:750}.expired .countdown-box{background:#f2f3f6}.expired .countdown-unit strong{color:#68758b}.history-details{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:12px 0}.history-points{font-weight:750;font-size:13px}.history-meta{font-size:12px;color:#7f8ba3;margin:8px 0}.history-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.history-actions select{flex:none;min-width:105px}.history-win{color:#20764b}.history-loss{color:#ae5b46}
 .history-grouped{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px}.history-group{background:#fff;border:1px solid #e2e7f1;border-radius:16px;overflow:hidden;min-width:0}.history-group>summary{cursor:pointer;list-style:none;padding:17px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}.history-group>summary::-webkit-details-marker{display:none}.history-group>summary:hover{background:#f8faff}.history-group>summary:focus-visible{outline:3px solid #a6b6ff;outline-offset:-3px}.history-group-label{display:flex;flex-direction:column;gap:4px;min-width:0}.history-group-meta{font-size:12px;color:#7f8ba3}.history-group-right{display:flex;align-items:center;gap:10px;flex:none;color:#69778e;font-size:13px}.history-group-right .chevron{font-size:18px;transition:transform .15s}.history-group[open] .chevron{transform:rotate(180deg)}.history-group-content{padding:0 14px 14px;display:grid;gap:12px}.history-group-content>.card{box-shadow:none;border:1px solid #e7ebf3;padding:17px}.history-group[open]>summary{border-bottom:1px solid #edf0f7;margin-bottom:12px}
@@ -737,6 +737,49 @@ html[data-theme="dark"] .avatar-collection-details[open]>summary,html[data-theme
 html[data-theme="dark"] .howto-intro{background:#293752}
 html[data-theme="dark"] .settings-tabs .btn[aria-selected="false"]{background:#29374d;color:#d0d9f1}
 @media(max-width:530px){.avatar-collection-details>summary{padding:15px 12px}.collection-summary-title{font-size:14px}.collection-summary-note{font-size:11px}.collection-inner{padding:5px 10px 13px}}
+
+/* v0.8.4-beta: gecategoriseerde, inklapbare wedstrijdklusjes */
+.task-list-options{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 16px}
+.task-list-options label{display:flex;flex:1 1 195px;flex-direction:column;gap:5px;font-size:12px;font-weight:700;color:#75829c}
+.task-list-options select{width:100%;min-width:0;padding:10px 11px;border-radius:10px;border:1px solid #c9d3e5;background:#fff;color:#263450;font-size:13px}
+.chore-list{display:grid;gap:7px}
+.chore-category-heading{margin:17px 0 4px;padding:0 4px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#7b8bae}
+.chore-category-heading:first-child{margin-top:2px}
+.chore-list-item{border:1px solid #dbe3f0;border-radius:12px;overflow:hidden;background:#fff}
+.chore-list-row{display:flex;align-items:center;gap:11px;width:100%;min-width:0;padding:11px 12px;border:0;background:transparent;text-align:left;color:inherit;cursor:pointer}
+.chore-list-row:hover,.chore-list-row.expanded{background:#f0f3ff}
+.chore-row-icon{width:35px;height:35px;display:grid;place-items:center;border-radius:9px;background:#e9efff;flex-shrink:0;font-size:19px}
+.chore-row-info{flex:1;min-width:0;display:grid;gap:4px}
+.chore-row-info strong{font-size:13px;line-height:1.25;overflow-wrap:anywhere}
+.chore-row-meta{display:flex;flex-wrap:wrap;gap:3px 6px;color:#78869f;font-size:11px;line-height:1.4}
+.chore-row-points{flex-shrink:0;font-size:12px;font-weight:800;color:#5266c2;white-space:nowrap}
+.chore-row-chevron{flex-shrink:0;color:#8290ac;font-size:17px;transition:transform .15s}
+.chore-list-row.expanded .chore-row-chevron{transform:rotate(180deg)}
+.chore-list-details{border-top:1px solid #e1e7f2;background:#f8faff;padding:14px}
+.chore-detail-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px 15px;margin-bottom:15px}
+.chore-detail-facts span{min-width:0;display:grid;gap:3px}
+.chore-detail-facts small{font-size:11px;color:#7c879e}
+.chore-detail-facts strong{font-size:12px;color:#283858;overflow-wrap:anywhere}
+.chore-confirm-block{display:grid;gap:9px}
+.chore-confirm-block>strong{font-size:13px}
+.chore-confirm-block .task-inline-button-slot{width:100%}
+.chore-confirm-block .task-complete-button{width:100%}
+.chore-confirm-block .hint{margin:0;font-size:11px}
+html[data-theme="dark"] .task-list-options select{background:#172437;color:#eaf1fc;border-color:#42536c}
+html[data-theme="dark"] .task-list-options label,html[data-theme="dark"] .chore-category-heading{color:#a9b8d6}
+html[data-theme="dark"] .chore-list-item{background:#1b293d;border-color:#374b67}
+html[data-theme="dark"] .chore-list-row:hover,html[data-theme="dark"] .chore-list-row.expanded{background:#2d3d61}
+html[data-theme="dark"] .chore-row-icon{background:#33476a}
+html[data-theme="dark"] .chore-row-meta,html[data-theme="dark"] .chore-detail-facts small{color:#a5b4cf}
+html[data-theme="dark"] .chore-row-points{color:#b5c0ff}
+html[data-theme="dark"] .chore-list-details{background:#202e44;border-color:#42536c}
+html[data-theme="dark"] .chore-detail-facts strong{color:#ecf1ff}
+@media(max-width:560px){.chore-list-row{gap:8px;padding:10px 9px}.chore-row-icon{width:29px;height:29px;font-size:16px}.chore-row-info strong{font-size:12px}.chore-row-meta{font-size:10px}.chore-row-points{font-size:11px}.task-list-options{gap:8px}.chore-list-details{padding:11px}}
+
+/* v0.8.4-beta — Side Quests en compact navigatiemenu */
+@media(max-width:620px){.app-nav{gap:1px}.app-nav .nav-item{font-size:9px;gap:3px;padding:8px 1px}.app-nav .nav-symbol{font-size:19px}}
+.sidequests-page{max-width:980px;margin:auto}.sidequests-page .card{margin-bottom:16px}.sidequest-form-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.sq-list{display:grid;gap:10px;margin-top:12px}.sq-card{padding:15px;border:1px solid #dfe6f3;border-radius:14px;background:#fafbff}.sq-card-top{display:flex;align-items:center;gap:11px}.sq-star{font-size:24px}.sq-card-main{min-width:0;flex:1;display:flex;flex-direction:column;gap:4px}.sq-card-main strong{overflow-wrap:anywhere}.sq-card-main small{color:#6c7890}.sq-points{white-space:nowrap;font-weight:800;color:#3c55b2}.sq-detail{margin-top:12px;border-top:1px solid #e0e6f1;padding-top:12px}.sq-detail p{overflow-wrap:anywhere}.sq-claim{margin-top:12px;width:100%}.sq-details-btn{margin-top:10px}.sidequests-page textarea{width:100%}
+html[data-theme="dark"] .sq-card{background:#202d40;border-color:#41516d}html[data-theme="dark"] .sq-card-main small{color:#bac9df}html[data-theme="dark"] .sq-points{color:#acb9ff}html[data-theme="dark"] .sq-detail{border-color:#41516d}
 </style>
 </head>
 <body>
@@ -745,20 +788,22 @@ html[data-theme="dark"] .settings-tabs .btn[aria-selected="false"]{background:#2
 <nav id="app-nav" class="app-nav" aria-label="Hoofdnavigatie">
 <button type="button" data-nav="home" class="nav-item active" aria-current="page"><span class="nav-symbol">⌂</span><span>Home</span></button>
 <button type="button" data-nav="competitions" class="nav-item"><span class="nav-symbol">⚔</span><span>Competities</span><span id="competition-notification-badge" class="competition-notification-badge hidden" aria-label="0 openstaande uitnodigingen">0</span></button>
+<button type="button" data-nav="sidequests" class="nav-item"><span class="nav-symbol">✨</span><span>Side Quests</span><span id="sidequest-nav-count" class="competition-notification-badge hidden">0</span></button>
 <button type="button" data-nav="leaderboard" class="nav-item"><span class="nav-symbol">🏆</span><span>Ranglijst</span></button>
 <button type="button" data-nav="achievements" class="nav-item"><span class="nav-symbol">🏅</span><span>Badges</span><span id="badge-notification-count" class="competition-notification-badge hidden" aria-label="0 te innen badges">0</span></button>
 <button type="button" data-nav="account" class="nav-item"><span class="nav-symbol">♙</span><span>Account</span></button>
 </nav>
 
-<section id="settings-panel" class="card settings-panel hidden" aria-label="Instellingen"><div class="settings-head"><h2 class="section-title" style="margin:0">Instellingen</h2><button class="btn secondary small" id="settings-close" type="button">Sluiten</button></div><div class="settings-tabs" role="tablist" aria-label="Instellingen"><button id="settings-changelog-tab" class="btn small" type="button" role="tab" aria-selected="true" aria-controls="settings-changelog-view">📝 Changelog</button><button id="settings-howto-tab" class="btn secondary small" type="button" role="tab" aria-selected="false" aria-controls="settings-howto-view">🎮 How to play</button></div><div id="settings-changelog-view" role="tabpanel" aria-labelledby="settings-changelog-tab"><p class="hint" style="margin-top:14px">Huidige versie: <strong class="version-text" id="settings-version">v0.7.18-alpha</strong> · Alpha-testversie</p><h3 class="section-title" style="margin:18px 0 6px">Wat is er nieuw?</h3><ul class="settings-changelog" id="changelog-list"></ul><button id="changelog-more" class="btn secondary small settings-expand" type="button" aria-expanded="false" aria-controls="changelog-list">Alle eerdere versies bekijken</button></div><div id="settings-howto-view" class="hidden" role="tabpanel" aria-labelledby="settings-howto-tab"><div class="howto-intro"><strong>⚔️ Welkom bij Klusjes-Oorlog!</strong><p>Maak van de dagelijkse klusjes een vriendelijke competitie. Kies je opdrachten, verdien punten en ontgrendel badges en Stofmonster-avatars.</p></div><div class="howto-steps">
+<section id="settings-panel" class="card settings-panel hidden" aria-label="Instellingen"><div class="settings-head"><h2 class="section-title" style="margin:0">Instellingen</h2><button class="btn secondary small" id="settings-close" type="button">Sluiten</button></div><div class="settings-tabs" role="tablist" aria-label="Instellingen"><button id="settings-changelog-tab" class="btn small" type="button" role="tab" aria-selected="true" aria-controls="settings-changelog-view">📝 Changelog</button><button id="settings-howto-tab" class="btn secondary small" type="button" role="tab" aria-selected="false" aria-controls="settings-howto-view">🎮 How to play</button></div><div id="settings-changelog-view" role="tabpanel" aria-labelledby="settings-changelog-tab"><p class="hint" style="margin-top:14px">Huidige versie: <strong class="version-text" id="settings-version">v0.8.4-beta</strong> · Beta-testversie</p><h3 class="section-title" style="margin:18px 0 6px">Wat is er nieuw?</h3><ul class="settings-changelog" id="changelog-list"></ul><button id="changelog-more" class="btn secondary small settings-expand" type="button" aria-expanded="false" aria-controls="changelog-list">Alle eerdere versies bekijken</button></div><div id="settings-howto-view" class="hidden" role="tabpanel" aria-labelledby="settings-howto-tab"><div class="howto-intro"><strong>⚔️ Welkom bij Klusjes-Oorlog!</strong><p>Maak van de dagelijkse klusjes een vriendelijke competitie. Kies je opdrachten, verdien punten en ontgrendel badges en Stofmonster-avatars.</p></div><div class="howto-steps">
 <details open><summary>1. 🏁 Start een wedstrijd</summary><p>Ga naar <strong>Competities → Nieuwe match</strong>. Zoek de gebruikersnaam van je tegenstander, kies een looptijd van 1, 3, 7, 14 of 30 dagen en verstuur de uitnodiging. De wedstrijd start wanneer je tegenstander accepteert.</p></details>
 <details><summary>2. 🧹 Kies jullie klusjes</summary><p>Met <strong>Standaard</strong> speel je met de algemene klusjes. Bij <strong>Gepersonaliseerd</strong> kies je zelf taken uit de uitgebreide catalogus; zoeken en filteren kan per categorie. Beide spelers krijgen dezelfde geselecteerde klusjes en basispunten.</p></details>
-<details><summary>3. ⚡ Verdien punten</summary><p>Open de wedstrijd en ga naar <strong>Pak je punten</strong>. Tik op een beschikbare klusjestegel en bevestig daaronder de voltooiing. De punten tellen direct mee voor jouw score. De speler met de meeste punten aan het einde wint; bij een gelijke stand is het gelijkspel.</p></details>
-<details><summary>4. 🔒 Wachttijd versus 📅 Gepland</summary><p><strong>Wachttijd</strong> is persoonlijk: na een uitvoering kun jij hetzelfde klusje tijdelijk niet opnieuw claimen binnen die competitie. <strong>Gepland</strong> gaat over onderhoud: een klusje is pas opnieuw nodig na de ingestelde frequentie. Die onderhoudsteller is gedeeld tussen dezelfde twee spelers, ook in een nieuwe match.</p><p>Een periodiek klusje zonder eerdere uitvoering wacht eerst zijn eerste frequentieperiode af. Niet-periodieke klusjes volgen alleen de ingestelde wachttijd.</p></details>
+<details><summary>3. ⚡ Verdien punten</summary><p>Open de wedstrijd en ga naar <strong>Pak je punten</strong>. Open een klusje in de gecategoriseerde lijst en bevestig de voltooiing in het uitklapgedeelte. De punten tellen direct mee voor jouw score. De speler met de meeste punten aan het einde wint; bij een gelijke stand is het gelijkspel.</p></details>
+<details><summary>4. 🔒 Wachttijd versus 📅 Gepland</summary><p><strong>Wachttijd</strong> is persoonlijk: na een uitvoering kun jij hetzelfde klusje tijdelijk niet opnieuw claimen binnen die competitie. <strong>Gepland</strong> gaat over onderhoud: een klusje is pas opnieuw nodig na de ingestelde frequentie. Die onderhoudsteller is gedeeld tussen dezelfde twee spelers, ook in een nieuwe match.</p><p>Een periodiek klusje is meteen uitvoerbaar, ook tijdens de eerste frequentieperiode. De timer bepaalt wanneer onderhoud aan de beurt is en wanneer een bonus kan ontstaan. De persoonlijke wachttijd kan een klusje wel tijdelijk blokkeren.</p></details>
 <details><summary>5. 🔥 Prioriteit en bonuspunten</summary><p>Wanneer een periodiek klusje opnieuw aan de beurt is, verschijnt het bij <strong>Tijd om aan te pakken!</strong>. Blijft het daarna liggen, dan kan de beloning oplopen van ×1 naar maximaal <strong>×2</strong>. Beide spelers zien dezelfde onderhoudsstatus en bonus. De persoonlijke wachttijd kan het uitvoeren nog tijdelijk blokkeren.</p></details>
 <details><summary>6. ↩️ Foutje gemaakt?</summary><p>Je kunt een eigen geregistreerd klusje binnen <strong>5 minuten</strong> ongedaan maken via Activiteiten. Beheerders kunnen registraties tijdens een actieve competitie corrigeren. Na afloop is de einduitslag definitief. Geannuleerde klusjes leveren geen punten op.</p></details>
 <details><summary>7. 🏅 Badges, XP en avatars</summary><p>Ga naar <strong>Badges</strong> om je achievements te bekijken. Behaalde badges geven niet automatisch XP: je moet de beloning zelf <strong>innen</strong>. Met voldoende XP stijg je in level en ontgrendel je een nieuwe Stofmonster-avatar. Via <strong>Account → Jouw Stofmonster-collectie</strong> kies je welke vrijgespeelde avatar je gebruikt.</p></details>
 <details><summary>8. 🏆 Ranglijst en rematches</summary><p>Bij <strong>Ranglijst</strong> vergelijk je spelers op onder meer punten, klusjes, competities en level, over de hele periode of per maand. In <strong>Competities → Geschiedenis</strong> bekijk je resultaten en kun je een rematch starten.</p></details>
+<details><summary>9. ✨ Side Quests</summary><p>Maak bij Side Quests een eenmalige opdracht aan met categorie, punten en een andere speler. Na goedkeuring blijft die opdracht tussen competities bestaan. Alleen tijdens een actieve competitie tussen jullie beiden kan één speler de quest voltooien; punten tellen mee in die wedstrijd. Dezelfde quest kan niet tweemaal worden geclaimd.</p></details>
 </div><p class="hint">Tip: open de onderdelen hierboven één voor één. De regels in een specifieke competitie, zoals de duur en geselecteerde klusjes, zijn bij het uitnodigen ingesteld.</p></div></section><div id="alert" class="message" role="alert"></div>
 
 <section id="account-panel" class="card account-panel hidden" aria-label="Mijn account">
@@ -769,6 +814,20 @@ html[data-theme="dark"] .settings-tabs .btn[aria-selected="false"]{background:#2
   <div class="account-group"><h3 class="section-title">Instellingen en informatie</h3><div id="account-settings-controls" class="account-actions"></div><div id="account-settings-slot"></div></div>
   <div class="account-group hidden" id="account-admin-group"><h3 class="section-title">Beheer</h3><p class="hint">Alleen zichtbaar voor administrators.</p><div id="account-admin-controls" class="account-actions"></div></div>
   <div class="account-group" id="account-session-group"><h3 class="section-title">Sessie</h3><div id="account-session-controls" class="account-actions"></div><p class="hint" id="account-signin-hint">Log in op Home om je competities te beheren.</p></div>
+</section>
+
+<section id="sidequests-panel" class="hidden sidequests-page" aria-label="Side Quests">
+ <div class="hub-hero"><div><span class="home-eyebrow">EENMALIGE MISSIES</span><h2 class="title">✨ Side Quests</h2><p>Maak samen bijzondere klussen af. De opdracht blijft bestaan tussen competities.</p></div><span class="hub-hero-icon" aria-hidden="true">✨</span></div>
+ <section class="card section-space"><h3 class="section-title">Nieuwe Side Quest</h3><form id="sidequest-form">
+  <div class="field"><label for="sq-name">Naam van de opdracht</label><input id="sq-name" maxlength="90" minlength="3" placeholder="Bijvoorbeeld: schuur opruimen" required></div>
+  <div class="field"><label for="sq-description">Omschrijving (optioneel)</label><textarea id="sq-description" maxlength="1000" rows="2" placeholder="Wat moet er gebeuren?"></textarea></div>
+  <div class="grid sidequest-form-grid"><div class="field"><label for="sq-category">Categorie</label><select id="sq-category"></select></div><div class="field"><label for="sq-points">Punten (1–1000)</label><input id="sq-points" type="number" min="1" max="1000" step="1" value="100" required></div></div>
+  <div class="field"><label for="sq-player">Delen met speler</label><input id="sq-player" maxlength="20" list="sq-player-results" placeholder="Gebruikersnaam" autocomplete="off" required><datalist id="sq-player-results"></datalist></div>
+  <button class="btn" type="submit">✨ Uitnodiging versturen</button>
+ </form><p class="hint">De ander moet eerst akkoord gaan. Daarna staat de Side Quest klaar in jullie competities. De punten zijn vanaf goedkeuring vastgelegd.</p></section>
+ <section class="card section-space"><div class="space"><h3 class="section-title">Uitnodigingen</h3><span id="sq-pending-count" class="pill">0</span></div><div id="sq-invitations" class="sq-list"></div></section>
+ <section class="card section-space"><h3 class="section-title">Actieve Side Quests</h3><div id="sq-active" class="sq-list"></div></section>
+ <section class="card section-space"><h3 class="section-title">Voltooid en afgewezen</h3><div id="sq-history" class="sq-list"></div></section>
 </section>
 
 <section id="leaderboard-panel" class="card leaderboard-panel hidden" aria-label="Openbaar leaderboard">
@@ -788,12 +847,12 @@ html[data-theme="dark"] .settings-tabs .btn[aria-selected="false"]{background:#2
 <div id="level-reward-overlay" class="level-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="level-reward-title" tabindex="-1"><div class="level-reward-card"><div class="level-sparkle" aria-hidden="true">✨ 🎉 ✨</div><div class="level-large" id="level-reward-number">LEVEL 2</div><img class="level-reward-avatar" id="level-reward-avatar" src="./avatars/level-2.webp" alt="Vrijgespeelde levelavatar"><div class="level-icon hidden" id="level-reward-icon" aria-hidden="true">🧹</div><h2 id="level-reward-title">Nieuw level!</h2><p id="level-reward-description"></p><p id="level-reward-more" class="hint"></p><button type="button" id="level-reward-close" class="btn">Geweldig! Verder spelen</button></div></div>
 <div id="loading" class="loading">Verbinding maken...</div>
 <section id="auth" class="auth card hidden"><h2 class="title">Welkom terug 👋</h2><p class="subtitle">Speel tegen vrienden en verdien punten.</p><div class="tabs"><button id="tab-login" class="active" type="button">Inloggen</button><button id="tab-register" type="button">Registreren</button></div><form id="auth-form"><div id="username-field" class="field hidden"><label for="username">Gebruikersnaam</label><input id="username" disabled autocomplete="username" minlength="3" maxlength="20" pattern="[a-zA-Z0-9_]{3,20}" placeholder="Bijv. stan123"><span class="hint">3–20 tekens: letters, cijfers of _</span></div><div class="field"><label for="email">E-mailadres</label><input id="email" type="email" autocomplete="email" required placeholder="jij@voorbeeld.nl"></div><div class="field"><label for="password">Wachtwoord</label><input id="password" type="password" minlength="6" autocomplete="current-password" required placeholder="Minimaal 6 tekens"></div><button id="auth-submit" class="btn" type="submit" style="width:100%">Inloggen</button></form><p class="hint" id="auth-hint" style="margin:15px 0 0">Nog geen account? Kies Registreren.</p></section>
-<main id="app" class="hidden"><section id="admin-panel" class="card hidden" style="margin-bottom:24px"><div class="space" style="margin-bottom:18px"><div><h2 class="section-title" style="margin:0 0 4px">⚙ Klusjesbeheer</h2><span class="hint">Wijzigingen gelden voor toekomstige competities. Lopende competities behouden hun vastgelegde punten en wachttijden.</span></div><button id="admin-refresh" class="btn secondary small" type="button">Vernieuwen</button></div><div class="admin-tabs" role="tablist" aria-label="Adminonderdelen"><button type="button" id="admin-tab-chores" class="btn small active" aria-selected="true">Klusjesbeheer</button><button type="button" id="admin-tab-competitions" class="btn secondary small" aria-selected="false">Competitiebeheer</button><button type="button" id="admin-tab-users" class="btn secondary small" aria-selected="false">Users</button><button type="button" id="admin-tab-system" class="btn secondary small" aria-selected="false">Systeembeheer</button></div><div id="admin-chores-view"><div class="picker-filters"><input id="admin-chore-search" type="search" placeholder="Zoek in alle klusjes…" aria-label="Zoek klusjes in beheer"><select id="admin-chore-category-filter" aria-label="Filter categorie beheer"></select></div><p id="admin-chore-count" class="hint"></p><div class="admin-scroll"><table class="admin-table"><thead><tr><th>Klusje</th><th>Categorie</th><th>Punten</th><th>Wachttijd</th><th>Frequentie</th><th>Status</th><th></th></tr></thead><tbody id="admin-list"><tr><td colspan="7">Laden...</td></tr></tbody></table></div><div class="divider"></div><h3 class="section-title" id="admin-form-title">Nieuw klusje</h3><form id="admin-form"><div class="admin-form-grid"><div class="field"><label for="admin-name">Naam</label><input id="admin-name" maxlength="100" required placeholder="Bijv. Ramen wassen"></div><div class="field"><label for="admin-points">Punten</label><input id="admin-points" type="number" min="1" step="1" max="100000" value="10" required></div><div class="field"><label for="admin-cooldown">Wachttijd (uren)</label><input id="admin-cooldown" type="number" min="0" step="1" max="100000" value="24" required></div></div><div class="field"><label for="admin-category">Categorie</label><select id="admin-category"></select></div><div class="field"><label for="admin-frequency">Terugkerend klusje</label><select id="admin-frequency">
+<main id="app" class="hidden"><section id="admin-panel" class="card hidden" style="margin-bottom:24px"><div class="space" style="margin-bottom:18px"><div><h2 class="section-title" style="margin:0 0 4px">⚙ Klusjesbeheer</h2><span class="hint">Wijzigingen gelden voor toekomstige competities. Lopende competities behouden hun vastgelegde punten en wachttijden.</span></div><button id="admin-refresh" class="btn secondary small" type="button">Vernieuwen</button></div><div class="admin-tabs" role="tablist" aria-label="Adminonderdelen"><button type="button" id="admin-tab-chores" class="btn small active" aria-selected="true">Klusjesbeheer</button><button type="button" id="admin-tab-competitions" class="btn secondary small" aria-selected="false">Competitiebeheer</button><button type="button" id="admin-tab-users" class="btn secondary small" aria-selected="false">Users</button><button type="button" id="admin-tab-system" class="btn secondary small" aria-selected="false">Systeembeheer</button></div><div id="admin-chores-view"><div class="picker-filters"><input id="admin-chore-search" type="search" placeholder="Zoek in alle klusjes…" aria-label="Zoek klusjes in beheer"><select id="admin-chore-category-filter" aria-label="Filter categorie beheer"></select></div><p id="admin-chore-count" class="hint"></p><div class="admin-scroll"><table class="admin-table"><thead><tr><th>Klusje</th><th>Categorie</th><th>Punten</th><th>Wachttijd</th><th>Frequentie</th><th>Status</th><th></th></tr></thead><tbody id="admin-list"><tr><td colspan="7">Laden...</td></tr></tbody></table></div><div id="admin-editor-home"><section id="admin-editor-shell" aria-label="Klusje toevoegen of bewerken"><div class="divider"></div><h3 class="section-title" id="admin-form-title">Nieuw klusje</h3><form id="admin-form"><div class="admin-form-grid"><div class="field"><label for="admin-name">Naam</label><input id="admin-name" maxlength="100" required placeholder="Bijv. Ramen wassen"></div><div class="field"><label for="admin-points">Punten</label><input id="admin-points" type="number" min="1" step="1" max="100000" value="10" required></div><div class="field"><label for="admin-cooldown">Wachttijd (uren)</label><input id="admin-cooldown" type="number" min="0" step="1" max="100000" value="24" required></div></div><div class="field"><label for="admin-category">Categorie</label><select id="admin-category"></select></div><div class="field"><label for="admin-frequency">Terugkerend klusje</label><select id="admin-frequency">
 <option value="">Geen frequentie — altijd zichtbaar</option>
 <option value="1">Dagelijks</option><option value="3">Iedere 3 dagen</option><option value="7">Wekelijks</option>
 <option value="14">Iedere 2 weken</option><option value="30">Maandelijks (30 dagen)</option>
 <option value="90">Iedere 3 maanden (90 dagen)</option><option value="182">Iedere 6 maanden (182 dagen)</option>
-<option value="365">Jaarlijks (365 dagen)</option></select><span class="hint">Wordt gedeeld met beide spelers, ook in een nieuwe competitie. Wachttijd blijft afzonderlijk gelden.</span></div><div class="field"><label for="admin-active">Beschikbaarheid</label><select id="admin-active"><option value="true">Actief — spelers kunnen dit klusje uitvoeren</option><option value="false">Uitgeschakeld — verborgen voor spelers</option></select></div><div class="admin-actions"><button id="admin-save" class="btn" type="submit">Klusje toevoegen</button><button id="admin-cancel" class="btn secondary hidden" type="button">Bewerken annuleren</button></div></form></div><div id="admin-competitions-view" class="hidden"><div class="space" style="flex-wrap:wrap"><div><h3 class="section-title" style="margin:0 0 4px">🏆 Competitiebeheer</h3><p class="hint" style="margin:0">Alle competities. Je kunt actieve competities verlengen, verkorten of direct beëindigen.</p></div><select id="admin-competition-filter" class="admin-filter" aria-label="Filter competities"><option value="alle">Alle competities</option><option value="actief">Actief</option><option value="uitnodiging">Uitnodigingen</option><option value="afgelopen">Afgelopen</option></select></div><div id="admin-competition-summary" class="admin-summary"></div><div id="admin-competition-list"><div class="empty">Kies Competitiebeheer om de competities op te halen.</div></div></div><div id="admin-users-view" class="hidden"><h3 class="section-title">👥 Gebruikersbeheer</h3><p class="hint">Zet een account tijdelijk op inactief. Het account behoudt alle bestaande scores, badges en competities, maar kan niet deelnemen aan nieuwe uitdagingen. Beheerders blijven altijd actief.</p><div id="admin-users-list" class="admin-scroll"><p class="hint">Open Users om accounts te laden.</p></div><p id="admin-users-message" class="hint" role="status"></p></div><div id="admin-system-view" class="hidden">
+<option value="365">Jaarlijks (365 dagen)</option></select><span class="hint">Onderhoudsherinnering en bonus worden gedeeld met beide spelers, ook in een nieuwe competitie. De frequentie blokkeert niet; de persoonlijke wachttijd blijft gelden.</span></div><div class="field"><label for="admin-active">Beschikbaarheid</label><select id="admin-active"><option value="true">Actief — spelers kunnen dit klusje uitvoeren</option><option value="false">Uitgeschakeld — verborgen voor spelers</option></select></div><div class="admin-actions"><button id="admin-save" class="btn" type="submit">Klusje toevoegen</button><button id="admin-cancel" class="btn secondary hidden" type="button">Bewerken annuleren</button></div></form></section></div></div><div id="admin-competitions-view" class="hidden"><div class="space" style="flex-wrap:wrap"><div><h3 class="section-title" style="margin:0 0 4px">🏆 Competitiebeheer</h3><p class="hint" style="margin:0">Alle competities. Je kunt actieve competities verlengen, verkorten of direct beëindigen.</p></div><select id="admin-competition-filter" class="admin-filter" aria-label="Filter competities"><option value="alle">Alle competities</option><option value="actief">Actief</option><option value="uitnodiging">Uitnodigingen</option><option value="afgelopen">Afgelopen</option></select></div><div id="admin-competition-summary" class="admin-summary"></div><div id="admin-competition-list"><div class="empty">Kies Competitiebeheer om de competities op te halen.</div></div></div><div id="admin-users-view" class="hidden"><h3 class="section-title">👥 Gebruikersbeheer</h3><p class="hint">Zet een account tijdelijk op inactief. Het account behoudt alle bestaande scores, badges en competities, maar kan niet deelnemen aan nieuwe uitdagingen. Beheerders blijven altijd actief.</p><div id="admin-users-list" class="admin-scroll"><p class="hint">Open Users om accounts te laden.</p></div><p id="admin-users-message" class="hint" role="status"></p></div><div id="admin-system-view" class="hidden">
 <h3 class="section-title">🛡️ Systeembeheer</h3>
 <p class="hint">Reset alle spelvoortgang in dit project. Accounts, beheerdersrechten en catalogi blijven behouden.</p>
 <p class="hint">Dit omvat competities, uitnodigingen, deelnemers, activiteiten, scores, badges, XP, avatars en onderhoudscycli.</p>
@@ -837,34 +896,63 @@ html[data-theme="dark"] .settings-tabs .btn[aria-selected="false"]{background:#2
     <button class="competition-subtab" type="button" data-competition-subpage="history" role="tab" aria-selected="false">🕘 <span>Geschiedenis</span></button>
   </nav>
   <div id="hub-inner"><section id="hub-competition-list" class="section-space home-competition-list"><div class="space hub-section-heading"><h3 class="section-title">Jouw competities</h3><span class="pill">Scores & countdowns</span></div><div class="grid" id="competitions"><div class="empty">Nog geen competities. Daag een vriend uit!</div></div></section>
-<section class="section-space hidden home-match-details" id="selected-area"><div class="space" style="margin-bottom:15px"><div class="details-heading"><button class="btn secondary small" id="back-to-competitions" type="button">← Alle competities</button><h3 class="section-title" id="selected-title" style="margin:0">Competitie</h3></div><span class="pill" id="selected-status">Live score</span></div><div class="duel-hero" id="duel-hero" aria-label="Tussenstand en uitgevoerde klusjes"><div class="duel-hero-loading">Duelgegevens laden…</div></div><div aria-label="Resterende competitietijd" class="countdown-box" id="competition-clock" role="timer"></div><div class="end-banner hidden" id="competition-result"></div><div id="chores-priority" class="chores-priority hidden" aria-label="Klusjes die aandacht nodig hebben"></div><div class="grid match-main-grid"><section class="card"><h3 class="section-title">⚡ Pak je punten</h3><p class="duel-task-hint">Kies een klusje en verdien punten voor jouw team.</p><div class="task-toolbar" aria-label="Filter beschikbare klusjes">
+<section class="section-space hidden home-match-details" id="selected-area"><div class="space" style="margin-bottom:15px"><div class="details-heading"><button class="btn secondary small" id="back-to-competitions" type="button">← Alle competities</button><h3 class="section-title" id="selected-title" style="margin:0">Competitie</h3></div><span class="pill" id="selected-status">Live score</span></div><div class="duel-hero" id="duel-hero" aria-label="Tussenstand en uitgevoerde klusjes"><div class="duel-hero-loading">Duelgegevens laden…</div></div><div aria-label="Resterende competitietijd" class="countdown-box" id="competition-clock" role="timer"></div><div class="end-banner hidden" id="competition-result"></div><div id="chores-priority" class="chores-priority hidden" aria-label="Klusjes die aandacht nodig hebben"></div><div class="grid match-main-grid"><section class="card"><h3 class="section-title">⚡ Pak je punten</h3><p class="duel-task-hint">Bekijk de klusjes per categorie. Tik op een regel voor details en bevestiging.</p><div class="task-toolbar" aria-label="Filter beschikbare klusjes">
   <div class="task-filters" role="group" aria-label="Klusjes filteren">
     <button type="button" class="task-filter active" data-task-filter="all" aria-pressed="true">Alles <span id="task-count-all"></span></button>
     <button type="button" class="task-filter" data-task-filter="ready" aria-pressed="false">⚡ Beschikbaar <span id="task-count-ready"></span></button>
-    <button type="button" class="task-filter" data-task-filter="waiting" aria-pressed="false">🔒 Wachttijd <span id="task-count-waiting"></span></button><button type="button" class="task-filter" data-task-filter="planned" aria-pressed="false">🗓 Gepland <span id="task-count-planned"></span></button>
+    <button type="button" class="task-filter" data-task-filter="waiting" aria-pressed="false">🔒 Wachttijd <span id="task-count-waiting"></span></button><button type="button" class="task-filter" data-task-filter="planned" aria-pressed="false">🗓 Gepland <span id="task-count-planned"></span></button><button type="button" class="task-filter" data-task-filter="never" aria-pressed="false">🆕 Nooit uitgevoerd <span id="task-count-never"></span></button><button type="button" class="task-filter" data-task-filter="sidequests" aria-pressed="false">✨ Side Quests <span id="task-count-sidequests"></span></button>
   </div>
   <div class="task-search-field"><span aria-hidden="true">⌕</span><input id="task-search" type="search" placeholder="Zoek een klusje…" aria-label="Zoek een klusje" autocomplete="off"></div>
 </div>
-<div id="task-tiles" class="task-tiles" role="group" aria-label="Kies een klusje"><p class="hint">Klusjes laden…</p></div>
+<div class="task-list-options"><label for="task-category">Categorie <select id="task-category" aria-label="Filter klusjes op categorie"></select></label><label for="task-sort">Sorteren <select id="task-sort" aria-label="Sorteer klusjes"><option value="category">Per categorie</option><option value="recent">Laatst uitgevoerd (nieuwste eerst)</option><option value="oldest">Laatst uitgevoerd (oudste eerst)</option><option value="name">Naam (A–Z)</option></select></label></div><div id="task-tiles" class="chore-list" role="group" aria-label="Kies een klusje"><p class="hint">Klusjes laden…</p></div>
 <select id="chore-select" class="hidden" aria-label="Geselecteerd klusje" tabindex="-1"><option value="">Selecteer een klusje</option></select>
-<div id="task-action-parking" class="hidden"><div class="task-selection" id="task-selection"><div class="task-selection-icon" id="task-selection-icon" aria-hidden="true">✨</div><div class="task-selection-info"><strong id="task-selection-name">Nog geen klusje gekozen</strong><span id="task-selection-detail">Tik op een tegel om te beginnen</span></div></div><button class="btn task-complete-button" id="complete-chore" type="button" disabled>✨ Kies eerst een klusje</button><p aria-live="polite" class="cooldown-note" id="chore-cooldown">Kies een klusje om de beschikbaarheid te bekijken.</p></div><p class="hint">De wachttijd geldt per speler en competitie. De onderhoudsfrequentie is voor beide spelers gedeeld, ook in nieuwe matches met dezelfde tegenstander.</p></section></div><div class="card section-space duel-feed"><h3 class="section-title">◷ Activiteiten</h3><div class="empty" id="activity">Nog geen activiteiten</div></div></section>
+<div id="task-action-parking" class="hidden"><div class="task-selection" id="task-selection"><div class="task-selection-icon" id="task-selection-icon" aria-hidden="true">✨</div><div class="task-selection-info"><strong id="task-selection-name">Nog geen klusje gekozen</strong><span id="task-selection-detail">Tik op een klusje om details te bekijken</span></div></div><button class="btn task-complete-button" id="complete-chore" type="button" disabled>✨ Kies eerst een klusje</button><p aria-live="polite" class="cooldown-note" id="chore-cooldown">Kies een klusje om de beschikbaarheid te bekijken.</p></div><p class="hint">Alle klusjes zijn direct uitvoerbaar, behalve tijdens je persoonlijke wachttijd. De onderhoudsfrequentie is een gedeelde herinnering voor beide spelers, ook in nieuwe matches met dezelfde tegenstander.</p></section></div><div class="card section-space duel-feed"><h3 class="section-title">◷ Activiteiten</h3><div class="empty" id="activity">Nog geen activiteiten</div></div></section>
 
 <section class="section-space home-social-area" id="hub-new-game" aria-label="Nieuwe match"><div class="home-section-heading"><div><span class="home-eyebrow">SAMEN SPELEN</span><h3 class="section-title">Start een nieuwe strijd</h3></div></div><div class="grid home-social-grid"><section class="card"><h3 class="section-title">Vriend uitdagen</h3><form id="challenge-form"><div class="field"><label for="challenge-name">Gebruikersnaam van je vriend</label><input aria-autocomplete="list" aria-controls="challenge-suggestions" aria-expanded="false" aria-haspopup="listbox" autocomplete="off" id="challenge-name" maxlength="20" placeholder="Zoek een speler..." required="" role="combobox"/><div aria-label="Beschikbare spelers" class="player-suggestions hidden" id="challenge-suggestions" role="listbox"></div><span class="hint" id="challenge-search-help">Klik op het veld om beschikbare spelers te bekijken.</span></div><div class="field"><label for="challenge-duration">Duur van de competitie</label><select id="challenge-duration"><option value="1">1 dag</option><option value="3">3 dagen</option><option selected="" value="7">7 dagen</option><option value="14">14 dagen</option><option value="30">30 dagen</option></select></div><div class="field"><label for="challenge-profile">Klusjesprofiel</label><select id="challenge-profile"><option value="standaard">Standaard — algemene klusjes</option><option value="gepersonaliseerd">Gepersonaliseerd — zelf kiezen</option></select></div><div class="hidden" id="challenge-custom"><div class="selection-tools"><button class="btn secondary small" id="challenge-all" type="button">Alles selecteren</button><button class="btn secondary small" id="challenge-none" type="button">Alles wissen</button><span class="hint" id="challenge-count">0 geselecteerd</span></div><div class="picker-filters"><input id="challenge-task-search" type="search" placeholder="Zoek een klusje…" aria-label="Zoek klusjes"><select id="challenge-task-category" aria-label="Filter op categorie"></select></div><div aria-label="Klusjes voor nieuwe competitie" class="task-picker" id="challenge-task-list"></div></div><p class="profile-summary" id="challenge-profile-summary">De algemene standaardklusjes worden gebruikt.</p><button class="btn" type="submit">Uitnodiging versturen</button></form><p class="hint">Je vriend moet eerst een account aanmaken en je uitdaging accepteren.</p></section></div></section><section class="section-space home-social-area" id="hub-invites" aria-label="Uitnodigingen"><div class="home-section-heading"><div><span class="home-eyebrow">JE UITNODIGINGEN</span><h3 class="section-title">Uitnodigingen beheren</h3></div></div><div class="grid home-social-grid"><section class="card"><h3 class="section-title">Ontvangen uitnodigingen</h3><div class="empty" id="invitations">Nog geen uitnodigingen</div></section></div><section class="section-space pending-invitations-section hidden" id="outgoing-invitations-section" aria-label="Verzonden uitnodigingen"><div class="space hub-section-heading"><h3 class="section-title">⏳ Wacht op reactie</h3><span class="pill" id="outgoing-invitation-count">0 verzonden</span></div><div id="outgoing-invitations" class="pending-invitation-list"></div></section></section>
 <section class="section-space home-history-area" id="hub-history"><div class="space" style="margin-bottom:15px"><h3 class="section-title" style="margin:0">Competitiegeschiedenis</h3><span class="pill">Eindstanden</span></div><div class="grid" id="history"><div class="empty">Nog geen afgelopen competities.</div></div></section></div>
-</section></main><footer class="footer">Klusjes-Oorlog · Samen wordt opruimen een spel · <span class="version-text" id="footer-version">v0.7.18-alpha</span></footer>
+</section></main><footer class="footer">Klusjes-Oorlog · Samen wordt opruimen een spel · <span class="version-text" id="footer-version">v0.8.4-beta</span></footer>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script>
 'use strict';
-const APP_VERSION='v0.7.18-alpha';
+const APP_VERSION='v0.8.4-beta';
 const CHANGELOG=[
+ {version:'v0.8.4-beta',date:'30 november 2026',changes:[
+  'Side Quests: maak een eenmalige opdracht met categorie, punten en een tegenstander; de andere speler moet deze eerst goedkeuren.',
+  'Side Quests blijven bestaan tussen wedstrijden en mogen slechts éénmaal in een actieve competitie met die speler worden afgerond.',
+  'De punten tellen mee in de lopende competitie en ranglijst. Afgelopen uitslagen blijven definitief.',
+  'Bij de klusjedetails zie je voortaan wie het klusje voor het laatst heeft uitgevoerd.',
+  'Nieuwe Supabase-migratie voor Side Quests, laatste uitvoerder en beveiligd back-up/herstel.'
+ ]},
+  {version:'v0.8.3-beta',date:'27 november 2026',changes:[
+    'Competitieklusjes staan nu als compacte, gecategoriseerde lijst in plaats van grote tegels.',
+    'Tik op een klusje voor details, laatste uitvoerder, onderhoudsteller en de bestaande bevestigingsknop.',
+    'Nieuw: filter Nooit uitgevoerd en sorteren op laatste uitvoering, categorie of naam.',
+    'Geen SQL-migratie: bestaande spelregels en persoonlijke wachttijd zijn ongewijzigd.'
+  ]},
+  {version:'v0.8.2-beta',date:'25 november 2026',changes:[
+    'Periodieke klusjes zijn direct uitvoerbaar: de onderhoudsfrequentie geeft alleen de volgende onderhoudsbeurt en eventuele bonus aan.',
+    'Gepland toont aankomend onderhoud, maar blokkeert de voltooiing niet meer. Beschikbaar en Alles tonen voortaan ook deze klusjes.',
+    'Na een uitvoering begint de gedeelde frequentieteller opnieuw. De persoonlijke wachttijd blijft gelden; bonuspunten lopen op tot maximaal ×2.',
+    'De beveiligde serverberekening is aangepast. Eenmalige Supabase SQL-migratie vereist.'
+  ]},
+  {version:'v0.8.1-beta',date:'23 november 2026',changes:[
+    'Klusjesbeheer: Bewerken opent nu direct onder het gekozen klusje, zonder te scrollen naar het formulier onderaan.',
+    'Na opslaan of annuleren klapt het formulier weer dicht en blijf je bij dezelfde plek in de lijst.',
+    'Geen veranderingen aan wedstrijdregels of database; geen SQL-update nodig.'
+  ]},
+  {version:'v0.8.0-beta',date:'22 november 2026',changes:[
+    'Start van de betatest met een grotere groep spelers.',
+    'De functies uit v0.7.18-alpha blijven behouden; in deze versie zijn geen spelregels of databasegegevens gewijzigd.',
+    'Feedback en gevonden fouten gebruiken we voor de volgende beta-updates.'
+  ]},
   {version:'v0.7.18-alpha',date:'22 november 2026',changes:[
     'Vergrendelde Stofmonster-avatars hebben een mysterieuze blur, slotje en een duidelijke levelaanduiding.',
     'Na het einde van een competitie is een klusje ongedaan maken niet meer mogelijk, ook niet via de server.',
     'Nieuw Users-tabblad voor beheerders: accounts tijdelijk uitschakelen en weer activeren.',
     'Inactieve accounts verdwijnen uit spelers zoeken en kunnen geen nieuwe uitdagingen ontvangen of accepteren. SQL-migratie vereist.'
   ]},
-  {version:'v0.7.18-alpha',date:'21 november 2026',changes:[
+  {version:'v0.7.17-alpha',date:'21 november 2026',changes:[
     'Beheerders kunnen spelvoortgang resetten en privéback-ups terugzetten na databasecontrole.',
     'Voor reset en herstel wordt in dezelfde transactie een back-up gemaakt.'
   ]},
@@ -1084,7 +1172,7 @@ const SUPABASE_KEY='sb_publishable_jUAm9SMsiFxj9Ic9ZLJifg_sHwPPnDa';
 const el=id=>document.getElementById(id);
 const show=(id,yes)=>el(id).classList.toggle('hidden',!yes);
 const expandedHistoryOpponents=new Set();
-const state={user:null,profile:null,competitions:[],selected:null,chores:[],competitionChores:[],records:[],isAdmin:false,adminChores:[],editingChore:null,adminCompetitions:[],adminTab:"chores",scoreboard:[],history:[],historyLoading:false,lastTimerSecond:-1,legacyRematches:new Map(),previewScores:new Map(),previewSignature:null};
+const state={sideQuests:[],lastDoers:new Map(),selectedParticipants:[],expandedSideQuest:null,user:null,profile:null,competitions:[],selected:null,chores:[],competitionChores:[],records:[],isAdmin:false,adminChores:[],editingChore:null,adminCompetitions:[],adminTab:"chores",scoreboard:[],history:[],historyLoading:false,lastTimerSecond:-1,legacyRematches:new Map(),previewScores:new Map(),previewSignature:null};
 let client;
 let authMode='login';
 let leaderboardRequest=0;let leaderboardShown=false;
@@ -1131,9 +1219,10 @@ function setCompetitionSubpage(page){
 }
 function navigate(view){
  if(view==='achievements'&&!state.user){msg('Log eerst in om je achievements te bekijken.');view='account';}
+ if(view==='sidequests'&&!state.user){msg('Log eerst in om Side Quests te bekijken.');view='account';}
  if(view==='admin'&&!state.isAdmin)view='account';
  currentView=view;
- const home=view==='home',hub=view==='competitions',admin=view==='admin',account=view==='account',leaderboard=view==='leaderboard',badges=view==='achievements';
+ const home=view==='home',hub=view==='competitions',admin=view==='admin',account=view==='account',leaderboard=view==='leaderboard',badges=view==='achievements',sidequests=view==='sidequests';
  show('account-panel',account);
  show('app',!!state.user&&(home||hub||admin));
  show('home-content',home);
@@ -1144,6 +1233,7 @@ function navigate(view){
  if(!account)show('settings-panel',false);
  leaderboardShown=leaderboard;if(!leaderboard)leaderboardRequest++;
  show('leaderboard-panel',leaderboard);
+ show('sidequests-panel',sidequests);if(sidequests&&state.user)loadSideQuests().catch(e=>msg(errorText(e)));
  achievementOpen=badges;if(!badges)achievementRequest++;
  show('achievements-panel',badges);
  if(leaderboard)refreshLeaderboard();
@@ -1153,6 +1243,88 @@ function navigate(view){
  document.querySelectorAll('[data-nav]').forEach(b=>{const active=b.dataset.nav===(admin?'account':view);b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
  window.scrollTo({top:0,behavior:'instant'});
 }
+
+// v0.8.4 — Side Quests. De server bepaalt toegangsrechten, eenmaligheid en punten.
+function sideQuestsForCompetition(){
+ const ids=new Set(state.selectedParticipants||[]);
+ return state.sideQuests.filter(q=>ids.size===2&&ids.has(q.aanmaker)&&ids.has(q.ontvanger));
+}
+function sideQuestCanComplete(q){const c=state.competitions.find(x=>x.id===state.selected);return !!c&&c.status==='actief'&&!competitionFinished(c)&&q.status==='actief'&&sideQuestsForCompetition().some(x=>x.id===q.id);}
+function sideQuestMarkup(q,inMatch=false){
+ const open=inMatch&&state.expandedSideQuest===q.id;
+ const other=q.aanmaker===state.user?.id?q.ontvanger_naam:q.aanmaker_naam;
+ const subtitle=inMatch?'Eenmalig · geen wachttijd':safe(q.categorie)+' · Met @'+safe(other);
+ const labels={uitnodiging:'Wacht op goedkeuring',actief:'Beschikbaar',voltooid:'Voltooid',geweigerd:'Geweigerd'};
+ const can=sideQuestCanComplete(q);
+ return `<article class="sq-card">
+  <div class="sq-card-top"><span class="sq-star">✨</span><div class="sq-card-main"><strong>${safe(q.naam)}</strong><small>${subtitle}</small></div><span class="sq-points">+${Number(q.punten)} pt</span></div>
+  ${inMatch?`<button class="btn secondary small sq-details-btn" type="button" data-sq-expand="${safe(q.id)}">${open?'Minder details ▲':'Details bekijken ▼'}</button>`:''}
+  ${(!inMatch||open)?`<div class="sq-detail"><p>${safe(q.omschrijving||'Geen extra omschrijving.')}</p><small>${safe(q.categorie)} · ${safe(labels[q.status]||q.status)}</small>
+   ${q.status==='voltooid'?`<p>✅ @${safe(q.voltooid_door_naam||'Speler')} · ${safe(new Date(q.voltooid_op).toLocaleString('nl-NL',{dateStyle:'medium',timeStyle:'short'}))}</p>`:''}
+   ${q.status==='uitnodiging'&&q.ontvanger===state.user?.id?`<div class="actions"><button class="btn small" data-sq-reply="${safe(q.id)}" data-sq-accept="true">Accepteren</button><button class="btn secondary small" data-sq-reply="${safe(q.id)}" data-sq-accept="false">Weigeren</button></div>`:''}
+   ${q.status==='actief'&&!inMatch?'<p class="hint">Voltooien kan tijdens een actieve competitie via het filter Side Quests.</p>':''}
+   ${q.status==='actief'&&inMatch?`<button class="btn sq-claim" type="button" data-sq-claim="${safe(q.id)}" ${can?'':'disabled'}>${can?'✓ Side Quest voltooien (+'+Number(q.punten)+' pt)':'Alleen in een actieve competitie te voltooien'}</button>`:''}
+   </div>`:''}</article>`;
+}
+function renderSideQuests(){
+ const quests=state.sideQuests||[];
+ const invites=quests.filter(q=>q.status==='uitnodiging');
+ const incoming=invites.filter(q=>q.ontvanger===state.user?.id);
+ el('sq-pending-count').textContent=incoming.length+' ontvangen';
+ const nav=el('sidequest-nav-count');nav.textContent=incoming.length;show('sidequest-nav-count',!!incoming.length);
+ el('sq-invitations').innerHTML=invites.length?invites.map(q=>sideQuestMarkup(q)).join(''):'<p class="hint">Geen Side Quest-uitnodigingen.</p>';
+ const active=quests.filter(q=>q.status==='actief');
+ el('sq-active').innerHTML=active.length?active.map(q=>sideQuestMarkup(q)).join(''):'<p class="hint">Nog geen actieve Side Quests.</p>';
+ const history=quests.filter(q=>q.status==='voltooid'||q.status==='geweigerd');
+ el('sq-history').innerHTML=history.length?history.map(q=>sideQuestMarkup(q)).join(''):'<p class="hint">Nog geen afgeronde Side Quests.</p>';
+}
+let sideQuestLoading=null;
+async function loadSideQuests(){
+ if(!state.user||!client)return;
+ if(sideQuestLoading)return sideQuestLoading;
+ sideQuestLoading=(async()=>{
+  const {data,error}=await client.rpc('side_quest_overzicht');if(error)throw error;
+  state.sideQuests=data||[];renderSideQuests();
+  if(state.selected&&taskFilter==='sidequests')renderTaskTiles();
+ })();
+ try{await sideQuestLoading;}finally{sideQuestLoading=null;}
+}
+const sqCategories=['Keuken','WC','Badkamer','Woonkamer','Slaapkamer','Kinderkamer','Hal & trap','Was & kleding','Ramen & deuren','Vloeren','Stof & oppervlakken','Huishouden','Buiten & tuin','Apparaten','Onderhoud','Overig'];
+el('sq-category').innerHTML=sqCategories.map(c=>`<option value="${safe(c)}">${safe(c)}</option>`).join('');
+el('sidequest-form').addEventListener('submit',async e=>{
+ e.preventDefault();const button=e.submitter;
+ await withButton(button,async()=>{
+  const {error}=await client.rpc('side_quest_aanmaken',{
+   p_naam:el('sq-name').value.trim(),p_omschrijving:el('sq-description').value.trim(),
+   p_categorie:el('sq-category').value,p_punten:Number(el('sq-points').value),p_gebruikersnaam:el('sq-player').value.trim().toLowerCase()
+  });if(error)throw error;
+  el('sidequest-form').reset();await loadSideQuests();msg('Side Quest-uitnodiging verstuurd!','success');
+ });
+});
+let sqSearchTimer;
+el('sq-player').addEventListener('input',()=>{
+ clearTimeout(sqSearchTimer);
+ sqSearchTimer=setTimeout(async()=>{
+  const term=el('sq-player').value.trim().toLowerCase();if(!term||!client)return;
+  try{const {data,error}=await client.rpc('zoek_spelers',{p_zoekterm:term});if(error)throw error;
+   el('sq-player-results').innerHTML=(data||[]).map(v=>`<option value="${safe(v.gebruikersnaam)}"></option>`).join('');
+  }catch(e){console.warn('Spelers zoeken mislukt:',e);}
+ },250);
+});
+async function handleSideQuestAction(event){
+ const expand=event.target.closest('[data-sq-expand]');
+ if(expand){state.expandedSideQuest=state.expandedSideQuest===expand.dataset.sqExpand?null:expand.dataset.sqExpand;renderTaskTiles();return;}
+ const reply=event.target.closest('[data-sq-reply]');
+ if(reply){await withButton(reply,async()=>{const {error}=await client.rpc('side_quest_beantwoorden',{p_id:reply.dataset.sqReply,p_accepteren:reply.dataset.sqAccept==='true'});if(error)throw error;await loadSideQuests();msg('Side Quest-uitnodiging verwerkt.','success');});return;}
+ const claim=event.target.closest('[data-sq-claim]');
+ if(claim){if(!state.selected||!sideQuestCanComplete(state.sideQuests.find(q=>q.id===claim.dataset.sqClaim)))return;
+  await withButton(claim,async()=>{const {error}=await client.rpc('side_quest_voltooien',{p_id:claim.dataset.sqClaim,p_competitie_id:state.selected});if(error)throw error;
+   await loadSideQuests();await selectCompetition(state.selected);try{await loadCompetitionPreviews();}catch{}msg('Side Quest voltooid! Punten toegekend.','success');});}
+}
+el('sq-invitations').addEventListener('click',handleSideQuestAction);
+el('sq-active').addEventListener('click',handleSideQuestAction);
+el('sq-history').addEventListener('click',handleSideQuestAction);
+
 function initSettings(){
  el('footer-version').textContent=APP_VERSION;
  el('settings-version').textContent=APP_VERSION;
@@ -1494,8 +1666,8 @@ el('leaderboard-results').addEventListener('click',e=>{
   renderLeaderboardTable();
 });
 async function bootstrap(){if(!window.supabase){show('loading',false);msg('De Supabase-bibliotheek kon niet laden. Controleer je internetverbinding.');return;}client=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});const {data,error}=await client.auth.getSession();if(error)throw error;await openUser(data.session?.user||null);client.auth.onAuthStateChange((_event,session)=>{const next=session?.user||null;if(next?.id!==state.user?.id){setTimeout(()=>openUser(next).catch(e=>msg(errorText(e))),0);}});}
-async function openUser(user){syncToken++;state.user=user;show('achievements-toggle',!!user);achievementOpen=false;achievementRequest++;achievementData=[];rewardState=null;rewardRequest++;selectedAvatarLevel=1;updateXPUI();show('achievements-panel',false);el('achievements-toggle').setAttribute('aria-expanded','false');show('loading',false);show('auth',!user);show('app',!!user);show('logout',!!user);show('logged-name',!!user);el('account-username').textContent=user?'Gebruiker':'Niet ingelogd';el('account-email').textContent=user?.email||'';show('account-session-group',!!user);show('account-signin-hint',!user);if(!user){syncStatus('Automatisch verversen gepauzeerd');adminChoreCache.clear();state.adminCompetitions=[];state.adminTab='chores';el('admin-toggle').textContent='⚙ Admin Mode';state.isAdmin=false;show('admin-toggle',false);show('admin-panel',false);state.selected=null;state.profile=null;state.competitionChores=[];periodicStatus.clear();state.scoreboard=[];state.history=[];state.legacyRematches=new Map();navigate('home');return;}await refreshAll();try{await fetchLevelThresholds();}catch(err){console.warn('XP-grenzen laden niet beschikbaar (v0.7.11 SQL):',err);}try{await fetchBadgeRewards();}catch(err){console.warn('XP en badges laden nog niet beschikbaar:',err);}try{await fetchSelectedAvatar();}catch(err){console.warn('Avatarselectie nog niet beschikbaar (v0.7.8 SQL):',err);renderAvatarCollection();}navigate('home');syncStatus('Automatisch verversen actief · elke 15 sec');}
-async function refreshAll(){if(!state.user)return;const {data:profile,error:pe}=await client.from('profiles').select('id,gebruikersnaam,naam').eq('id',state.user.id).single();if(pe)throw pe;state.profile=profile;const {data:isAdmin,error:adminError}=await client.rpc('is_admin');if(adminError)throw adminError;state.isAdmin=isAdmin===true;show('admin-toggle',state.isAdmin);show('account-admin-group',state.isAdmin);if(!state.isAdmin)show('admin-panel',false);el('account-username').textContent='@'+(profile.gebruikersnaam||profile.naam);el('account-email').textContent=state.user?.email||'';el('logged-name').textContent='@'+(profile.gebruikersnaam||profile.naam);el('welcome').textContent='Hoi, '+(profile.gebruikersnaam||profile.naam)+' 👋';const [{data:members,error:me},{data:chores,error:ce}]=await Promise.all([client.from('competitie_deelnemers').select('competitie_id,gebruiker_id,status,competities(id,naam,status,aangemaakt_door,duur_dagen,start_op,eindigt_op,aangemaakt_op,rematch_van,klusjesprofiel)').eq('gebruiker_id',state.user.id),client.from('klusjes').select('id,naam,punten,wachttijd_uren,standaard,categorie').eq('actief',true).order('naam')]);if(me)throw me;if(ce)throw ce;state.chores=chores||[];renderChallengeTaskList();state.competitions=(members||[]).filter(x=>x.competities).map(x=>({id:x.competitie_id,myStatus:x.status,...x.competities})).sort((a,b)=>b.id-a.id);renderInvitations();renderCompetitions();renderChores();try{await loadCompetitionPreviews();}catch(err){console.warn('Scorepreviews tijdelijk niet beschikbaar:',err);}await loadHistory();if(state.selected&&state.competitions.some(c=>c.id===state.selected&&c.myStatus==='geaccepteerd'&&c.status!=='uitnodiging'))await selectCompetition(state.selected);else{state.selected=null;state.competitionChores=[];periodicStatus.clear();show('selected-area',false);}}
+async function openUser(user){syncToken++;state.user=user;show('achievements-toggle',!!user);achievementOpen=false;achievementRequest++;achievementData=[];rewardState=null;rewardRequest++;selectedAvatarLevel=1;updateXPUI();show('achievements-panel',false);el('achievements-toggle').setAttribute('aria-expanded','false');show('loading',false);show('auth',!user);show('app',!!user);show('logout',!!user);show('logged-name',!!user);el('account-username').textContent=user?'Gebruiker':'Niet ingelogd';el('account-email').textContent=user?.email||'';show('account-session-group',!!user);show('account-signin-hint',!user);if(!user){syncStatus('Automatisch verversen gepauzeerd');adminChoreCache.clear();state.adminCompetitions=[];state.adminTab='chores';el('admin-toggle').textContent='⚙ Admin Mode';state.isAdmin=false;show('admin-toggle',false);show('admin-panel',false);state.selected=null;state.profile=null;state.competitionChores=[];periodicStatus.clear();state.scoreboard=[];state.history=[];state.legacyRematches=new Map();state.sideQuests=[];state.lastDoers=new Map();navigate('home');return;}await refreshAll();try{await fetchLevelThresholds();}catch(err){console.warn('XP-grenzen laden niet beschikbaar (v0.7.11 SQL):',err);}try{await fetchBadgeRewards();}catch(err){console.warn('XP en badges laden nog niet beschikbaar:',err);}try{await fetchSelectedAvatar();}catch(err){console.warn('Avatarselectie nog niet beschikbaar (v0.7.8 SQL):',err);renderAvatarCollection();}navigate('home');syncStatus('Automatisch verversen actief · elke 15 sec');}
+async function refreshAll(){if(!state.user)return;const {data:profile,error:pe}=await client.from('profiles').select('id,gebruikersnaam,naam').eq('id',state.user.id).single();if(pe)throw pe;state.profile=profile;const {data:isAdmin,error:adminError}=await client.rpc('is_admin');if(adminError)throw adminError;state.isAdmin=isAdmin===true;show('admin-toggle',state.isAdmin);show('account-admin-group',state.isAdmin);if(!state.isAdmin)show('admin-panel',false);el('account-username').textContent='@'+(profile.gebruikersnaam||profile.naam);el('account-email').textContent=state.user?.email||'';el('logged-name').textContent='@'+(profile.gebruikersnaam||profile.naam);el('welcome').textContent='Hoi, '+(profile.gebruikersnaam||profile.naam)+' 👋';const [{data:members,error:me},{data:chores,error:ce}]=await Promise.all([client.from('competitie_deelnemers').select('competitie_id,gebruiker_id,status,competities(id,naam,status,aangemaakt_door,duur_dagen,start_op,eindigt_op,aangemaakt_op,rematch_van,klusjesprofiel)').eq('gebruiker_id',state.user.id),client.from('klusjes').select('id,naam,punten,wachttijd_uren,standaard,categorie').eq('actief',true).order('naam')]);if(me)throw me;if(ce)throw ce;state.chores=chores||[];renderChallengeTaskList();state.competitions=(members||[]).filter(x=>x.competities).map(x=>({id:x.competitie_id,myStatus:x.status,...x.competities})).sort((a,b)=>b.id-a.id);renderInvitations();renderCompetitions();renderChores();try{await loadCompetitionPreviews();}catch(err){console.warn('Scorepreviews tijdelijk niet beschikbaar:',err);}await loadHistory();try{await loadSideQuests();}catch(e){console.warn('Side Quests nog niet beschikbaar:',e.message);}if(state.selected&&state.competitions.some(c=>c.id===state.selected&&c.myStatus==='geaccepteerd'&&c.status!=='uitnodiging'))await selectCompetition(state.selected);else{state.selected=null;state.competitionChores=[];periodicStatus.clear();show('selected-area',false);}}
 function timeRemaining(iso){if(!iso)return 0;return Math.max(0,new Date(iso).getTime()-Date.now());}
 function durationParts(ms){let sec=Math.max(0,Math.ceil(ms/1000));const d=Math.floor(sec/86400);sec%=86400;const h=Math.floor(sec/3600);sec%=3600;const m=Math.floor(sec/60);return [d,h,m,sec%60];}
 function durationText(ms){const [d,h,m,sec]=durationParts(ms);return (d?d+'d ':'')+String(h).padStart(2,'0')+'u '+String(m).padStart(2,'0')+'m '+String(sec).padStart(2,'0')+'s';}
@@ -1767,33 +1939,63 @@ function taskCooldownMs(task){
   const last=state.records.filter(r=>!r.geannuleerd_op&&r.gebruiker_id===state.user.id&&Number(r.klusje_id)===Number(task.id)).reduce((max,r)=>Math.max(max,new Date(r.voltooid_op).getTime()),0);
   return last?Math.max(0,last+Number(task.wachttijd_uren)*3600000-Date.now()):0;
 }
+function taskLastExecution(task){
+  const p=periodInfo(task);
+  // Bij periodiek onderhoud is dit de laatst geregistreerde uitvoering van het duo,
+  // ook uit eerdere competities. Voor eenmalige klusjes de huidige competitie.
+  if(p?.laatste_uitvoering)return new Date(p.laatste_uitvoering).getTime()||0;
+  const doer=state.lastDoers?.get(Number(task.id));if(doer?.voltooid_op)return new Date(doer.voltooid_op).getTime()||0;
+  return state.records.reduce((latest,r)=>!r.geannuleerd_op&&Number(r.klusje_id)===Number(task.id)?Math.max(latest,new Date(r.voltooid_op).getTime()||0):latest,0);
+}
+function taskLastDoer(task){return state.lastDoers?.get(Number(task.id))?.gebruikersnaam||'';}
+function taskLastText(task){const time=taskLastExecution(task);return time?new Date(time).toLocaleDateString('nl-NL',{day:'numeric',month:'short',year:'numeric'}):'Nooit uitgevoerd';}
+function taskCategory(task){return task.categorie||state.chores.find(c=>Number(c.id)===Number(task.id))?.categorie||'Overig';}
+function taskMaintenanceText(task){
+  const p=periodInfo(task);if(!p?.frequentie_dagen)return 'Geen onderhoudsfrequentie';
+  const wait=periodWaitMs(task);
+  if(wait>0)return '🗓 Nog '+durationText(wait)+' tot onderhoud';
+  const days=urgentDays(task);
+  return days>=1?'🔥 '+Math.floor(days)+' dagen achterstallig':'🔥 Onderhoud aan de beurt';
+}
 function renderTaskTiles(){
   const panel=el('task-tiles');if(!panel)return;
   const c=state.competitions.find(x=>x.id===state.selected);
   const ended=!c||c.status!=='actief'||competitionFinished(c);
   const query=el('task-search').value.trim().toLocaleLowerCase('nl-NL');
-  const tasks=state.competitionChores.filter(t=>t.naam.toLocaleLowerCase('nl-NL').includes(query));
-  const due=tasks.filter(t=>periodicReady(t));
-  const ready=due.filter(t=>!taskCooldownMs(t));const waiting=due.filter(t=>taskCooldownMs(t));
-  const planned=tasks.filter(t=>!periodicReady(t));
-  el('task-count-all').textContent=due.length;el('task-count-ready').textContent=ready.length;
+  const cat=el('task-category')?.value||'';
+  const tasks=state.competitionChores.filter(t=>t.naam.toLocaleLowerCase('nl-NL').includes(query)&&(!cat||taskCategory(t)===cat));
+  const ready=tasks.filter(t=>!taskCooldownMs(t)),waiting=tasks.filter(t=>taskCooldownMs(t));
+  const planned=tasks.filter(t=>periodInfo(t)?.frequentie_dagen&&periodWaitMs(t)>0);
+  const never=tasks.filter(t=>!taskLastExecution(t));const sideTasks=sideQuestsForCompetition().filter(q=>q.status==='actief');
+  el('task-count-all').textContent=tasks.length;el('task-count-ready').textContent=ready.length;
   el('task-count-waiting').textContent=waiting.length;el('task-count-planned').textContent=planned.length;
+  el('task-count-never').textContent=never.length;el('task-count-sidequests').textContent=sideTasks.length;
   document.querySelectorAll('[data-task-filter]').forEach(b=>{const on=b.dataset.taskFilter===taskFilter;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
-  const completeButton=el('complete-chore');const parking=el('task-action-parking');
+  const completeButton=el('complete-chore'),parking=el('task-action-parking');
   if(completeButton&&completeButton.parentElement!==parking)parking.appendChild(completeButton);
-  let list=taskFilter==='ready'?ready:taskFilter==='waiting'?waiting:taskFilter==='planned'?planned:due;
-  list=[...list].sort((a,b)=>urgentDays(b)-urgentDays(a)||a.naam.localeCompare(b.naam,'nl'));
-  if(!list.length){panel.innerHTML='<div class="task-tile-empty">'+(query?'Geen klusjes gevonden.':taskFilter==='planned'?'Geen geplande klusjes.':taskFilter==='waiting'?'Geen klusjes in wachttijd.':taskFilter==='ready'?'Geen beschikbare klusjes.':'Geen klusjes die nu uitgevoerd hoeven te worden.')+'</div>';renderPriorities();return;}
+ if(taskFilter==='sidequests'){panel.innerHTML=sideTasks.length?sideTasks.map(q=>sideQuestMarkup(q,true)).join(''):'<div class="task-tile-empty">Geen actieve Side Quests met deze tegenstander.</div>';renderPriorities();return;}
+  let list=taskFilter==='ready'?ready:taskFilter==='waiting'?waiting:taskFilter==='planned'?planned:taskFilter==='never'?never:tasks;
+  const sort=el('task-sort')?.value||'category';
+  list=[...list].sort((a,b)=>{
+    if(sort==='recent')return (taskLastExecution(b)||-1)-(taskLastExecution(a)||-1)||a.naam.localeCompare(b.naam,'nl');
+    if(sort==='oldest')return (taskLastExecution(a)||0)-(taskLastExecution(b)||0)||a.naam.localeCompare(b.naam,'nl');
+    if(sort==='name')return a.naam.localeCompare(b.naam,'nl');
+    return (CHORE_CATEGORIES.indexOf(taskCategory(a))-CHORE_CATEGORIES.indexOf(taskCategory(b)))||a.naam.localeCompare(b.naam,'nl');
+  });
+  if(!list.length){panel.innerHTML='<div class="task-tile-empty">'+(query?'Geen klusjes gevonden.':taskFilter==='never'?'Alle getoonde klusjes zijn al eens uitgevoerd.':taskFilter==='planned'?'Geen gepland onderhoud.':taskFilter==='waiting'?'Geen klusjes in wachttijd.':taskFilter==='ready'?'Geen beschikbare klusjes.':'Geen klusjes gevonden.')+'</div>';renderPriorities();return;}
   const selected=el('chore-select').value;
-  const columns=window.innerWidth>=1130?4:window.innerWidth>=760?3:2;
-  const chosenIndex=list.findIndex(t=>String(t.id)===selected&&!ended&&!taskCooldownMs(t)&&periodicReady(t));
-  const actionAfter=chosenIndex<0?-1:Math.min(list.length-1,Math.ceil((chosenIndex+1)/columns)*columns-1);
-  panel.innerHTML=list.map((t,index)=>{
-    const ms=taskCooldownMs(t),wait=periodWaitMs(t),blocked=ended||ms>0||wait>0,chosen=String(t.id)===selected&&!blocked;
-    const status=ended?'Competitie voorbij':wait?'🗓 Over '+durationText(wait):ms?'🔒 '+durationText(ms):'✓ Beschikbaar';
+  let previousCategory='';
+  panel.innerHTML=list.map(t=>{
+    const id=Number(t.id),ms=taskCooldownMs(t),chosen=String(t.id)===selected;
+    const status=ended?'Competitie voorbij':ms?'🔒 '+durationText(ms):'✓ Beschikbaar';
     const points=periodicPoints(t),multi=periodicMultiplier(t),frequency=periodInfo(t)?.frequentie_dagen;
-    const tile=`<div class="task-tile-wrap"><button type="button" class="task-tile ${chosen?'selected':''}" data-chore-id="${Number(t.id)}" aria-pressed="${chosen}" ${blocked?'disabled':''} aria-label="${safe(t.naam)}, ${points} punten, ${safe(status)}"><span class="task-tile-icon" aria-hidden="true">${taskIcon(t.naam)}</span><span class="task-tile-name">${safe(t.naam)}</span>${frequency?`<span class="task-tile-due">${safe(scheduleLabel(frequency))}${multi>1?' · ×'+String(multi).replace('.',','):''}</span>`:''}<span class="task-tile-bottom"><span class="task-tile-points">+${points} pt</span><span class="task-tile-status" data-task-cooldown="${Number(t.id)}">${safe(status)}</span></span>${chosen?'<span class="task-tile-selectedmark" aria-hidden="true">✓</span>':blocked?'<span class="task-tile-lock" aria-hidden="true">🔒</span>':''}</button></div>`;
-    return tile+(index===actionAfter?'<div class="task-inline-action task-inline-action-wide" data-inline-confirm role="group" aria-label="Bevestig geselecteerd klusje"><span class="task-inline-label">✓ Klaar met dit klusje?</span><div class="task-inline-button-slot"></div></div>':'');
+    const category=taskCategory(t),last=taskLastText(t),maintenance=taskMaintenanceText(t);
+    const header=sort==='category'&&category!==previousCategory?`<h4 class="chore-category-heading">${safe(category)}</h4>`:'';
+    previousCategory=category;
+    const shortFreq=frequency?(periodWaitMs(t)>0?'🗓 '+safe(scheduleLabel(frequency)):'🔥 '+safe(scheduleLabel(frequency))):'—';
+    const main=`<button class="chore-list-row ${chosen?'expanded':''}" type="button" data-chore-id="${id}" aria-expanded="${chosen}" aria-controls="chore-details-${id}"><span class="chore-row-icon" aria-hidden="true">${taskIcon(t.naam)}</span><span class="chore-row-info"><strong>${safe(t.naam)}</strong><span class="chore-row-meta"><span>${safe(status)}</span><span>· ${safe(last)}</span><span>· ${shortFreq}</span></span></span><span class="chore-row-points">+${points} pt</span><span class="chore-row-chevron" aria-hidden="true">⌄</span></button>`;
+    const extra=chosen?`<div class="chore-list-details" id="chore-details-${id}"><div class="chore-detail-facts"><span><small>Categorie</small><strong>${safe(category)}</strong></span><span><small>Laatste uitvoering</small><strong>${safe(last)}</strong></span><span><small>Uitgevoerd door</small><strong>${safe(taskLastDoer(t)?'@'+taskLastDoer(t):'Nog niemand')}</strong></span><span><small>Frequentie</small><strong>${safe(scheduleLabel(frequency))}</strong></span><span><small>Onderhoud</small><strong>${safe(maintenance)}</strong></span><span><small>Persoonlijke wachttijd</small><strong>${safe(cooldownLabel(t.wachttijd_uren))}</strong></span><span><small>Te verdienen</small><strong>+${points} pt${multi>1?' · ×'+String(multi).replace('.',','):''}</strong></span></div><div class="chore-confirm-block"><strong>✓ Klaar met dit klusje?</strong><div class="task-inline-button-slot"></div><p class="hint">${safe(status)}</p></div></div>`:'';
+    return header+`<div class="chore-list-item">${main}${extra}</div>`;
   }).join('');
   const slot=panel.querySelector('.task-inline-button-slot');if(slot&&completeButton)slot.appendChild(completeButton);
   renderPriorities();
@@ -1809,11 +2011,10 @@ function getChoreAvailability(){
   if(!c||competitionFinished(c)||c.status!=='actief')return {enabled:false,text:'Deze competitie is afgelopen.'};
   const selected=state.competitionChores.find(x=>String(x.id)===el('chore-select').value);
   if(!selected)return {enabled:false,text:'Kies een klusje om de beschikbaarheid te bekijken.'};
-  const periodWait=periodWaitMs(selected);
-  if(periodWait>0)return {enabled:false,text:'Nog niet aan de beurt · over '+durationText(periodWait),waiting:true};
   const ms=taskCooldownMs(selected);
   if(ms>0)return {enabled:false,text:'Nog '+durationText(ms)+' individuele wachttijd.',waiting:true};
-  return {enabled:true,text:'Beschikbaar · '+periodicPoints(selected)+' punten'+(periodicMultiplier(selected)>1?' (×'+String(periodicMultiplier(selected)).replace('.',',')+' bonus)':'')+' · wachttijd '+cooldownLabel(selected.wachttijd_uren)};
+  const wait=periodWaitMs(selected);
+  return {enabled:true,text:'Beschikbaar · '+periodicPoints(selected)+' punten'+(periodicMultiplier(selected)>1?' (×'+String(periodicMultiplier(selected)).replace('.',',')+' bonus)':'')+(wait>0?' · volgend onderhoud over '+durationText(wait):'')+' · wachttijd '+cooldownLabel(selected.wachttijd_uren)};
 }
 function updateChoreAvailability(){
   const c=state.competitions.find(x=>x.id===state.selected);if(!c)return;
@@ -1825,24 +2026,24 @@ function updateChoreAvailability(){
   el('chore-cooldown').textContent=status.text;el('chore-cooldown').classList.toggle('waiting',!!status.waiting);
   el('task-selection-icon').textContent=selected?taskIcon(selected.naam):'✨';
   el('task-selection-name').textContent=selected?selected.naam:'Nog geen klusje gekozen';
-  el('task-selection-detail').textContent=selected?(status.waiting?status.text:status.enabled?'+'+periodicPoints(selected)+' punten · '+cooldownLabel(selected.wachttijd_uren)+' wachttijd':status.text):'Tik op een tegel om te beginnen';
+  el('task-selection-detail').textContent=selected?(status.waiting?status.text:status.enabled?'+'+periodicPoints(selected)+' punten · '+cooldownLabel(selected.wachttijd_uren)+' wachttijd':status.text):'Tik op een klusje om details te bekijken';
 }
 function updateTaskTileTimers(){
-  let needsRender=false;
-  for(const badge of document.querySelectorAll('#task-tiles [data-task-cooldown]')){
-    const task=state.competitionChores.find(t=>Number(t.id)===Number(badge.dataset.taskCooldown));if(!task)continue;
-    const ms=taskCooldownMs(task),period=periodWaitMs(task),tile=badge.closest('button');
+  // Vernieuw de tijdlabels zonder een opengeklapte regel steeds opnieuw op te bouwen.
+  for(const item of document.querySelectorAll('#task-tiles .chore-list-item')){
+    const button=item.querySelector('[data-chore-id]');if(!button)continue;
+    const task=state.competitionChores.find(t=>Number(t.id)===Number(button.dataset.choreId));if(!task)continue;
+    const status=item.querySelector('.chore-row-meta span');
     const c=state.competitions.find(x=>x.id===state.selected);
-    const ended=!c||c.status!=='actief'||competitionFinished(c);
-    if((!ended&&tile.disabled&&ms===0&&period===0)||(ended&&!tile.disabled)||(!ended&&!tile.disabled&&period>0)){needsRender=true;break;}
-    badge.textContent=ended?'Competitie voorbij':period?'🗓 Over '+durationText(period):ms?'🔒 '+durationText(ms):'✓ Beschikbaar';
+    const ms=taskCooldownMs(task);
+    if(status)status.textContent=!c||c.status!=='actief'||competitionFinished(c)?'Competitie voorbij':ms?'🔒 '+durationText(ms):'✓ Beschikbaar';
   }
-  if(needsRender)renderTaskTiles();
 }
+
 function renderSelectedClock(){const c=state.competitions.find(x=>x.id===state.selected);if(!c)return;const finished=competitionFinished(c);el('selected-status').textContent=finished?'Afgelopen':'Live score';el('selected-area').classList.toggle('expired',finished);const clock=el('competition-clock');clock.innerHTML=finished?'<strong>⏱ De competitietijd is verstreken</strong>':c.eindigt_op?clockMarkup(timeRemaining(c.eindigt_op)):'Starttijd niet beschikbaar';const box=el('competition-result');show('competition-result',finished);if(finished){const leaders=state.scoreboard;const best=leaders[0]?.points??0;const winners=leaders.filter(x=>x.points===best);box.textContent=winners.length>1?'🤝 Gelijkspel! Beide spelers hebben '+best+' punten.':winners.length===1?'🏆 Winnaar: @'+winners[0].name+' met '+best+' punten!':'De competitie is afgelopen.';}updateChoreAvailability();}
 function tickCountdowns(){if(!state.user)return;const now=Math.floor(Date.now()/1000);if(now===state.lastTimerSecond)return;state.lastTimerSecond=now;for(const node of document.querySelectorAll('[data-competition-remaining]')){const c=state.competitions.find(x=>x.id===Number(node.dataset.competitionRemaining));if(!c)continue;node.textContent=c.status==='actief'&&c.eindigt_op?(competitionFinished(c)?'Tijd verstreken':durationText(timeRemaining(c.eindigt_op))+' resterend'):(c.duur_dagen||7)+' dagen na acceptatie';}if(state.selected){renderSelectedClock();updateTaskTileTimers();for(const button of document.querySelectorAll('#activity [data-undo]')){const record=state.records.find(r=>Number(r.id)===Number(button.dataset.undo));if(!record||record.geannuleerd_op||competitionFinished(state.competitions.find(c=>c.id===state.selected))||Date.now()-new Date(record.voltooid_op).getTime()>300000)button.remove();}}if(!state.historyLoading&&state.competitions.some(c=>competitionFinished(c)&&c.myStatus==='geaccepteerd'&&c.start_op&&!state.history.some(h=>h.id===c.id))){renderCompetitions();loadHistory().catch(e=>msg(errorText(e)));}}
 async function fetchAllRecords(id){const all=[];for(let start=0;start<100000;start+=1000){const {data,error}=await client.from('voltooide_klusjes').select('id,gebruiker_id,klusje_id,punten_verdiend,voltooid_op,geannuleerd_op,klusjes(naam)').eq('competitie_id',id).order('voltooid_op',{ascending:false}).range(start,start+999);if(error)throw error;all.push(...(data||[]));if(!data||data.length<1000)break;}return all;}
-async function selectCompetition(id){let c=state.competitions.find(x=>x.id===id&&x.myStatus==='geaccepteerd'&&x.status!=='uitnodiging');if(!c)return;if(state.selected!==id){taskFilter='all';el('task-search').value='';el('chore-select').value='';}state.selected=id;show('selected-area',true);el('selected-title').textContent=c.naam;const [{data:participants,error:pe},records,{data:matched,error:ke},{data:periodic,error:periodicError}]=await Promise.all([client.from('competitie_deelnemers').select('gebruiker_id,status,profiles(gebruikersnaam,naam)').eq('competitie_id',id),fetchAllRecords(id),client.from('competitie_klusjes').select('klusje_id,punten,wachttijd_uren,klusjes(naam)').eq('competitie_id',id),client.rpc('klusjes_periodieke_status',{p_competitie_id:id})]);if(pe)throw pe;if(ke)throw ke;if(periodicError)throw Error('Onderhoudsgegevens niet beschikbaar. Voer eerst SQL-update v0.7.12 uit: '+periodicError.message);periodicStatus=new Map((periodic||[]).map(p=>[Number(p.klusje_id),p]));state.competitionChores=(matched||[]).map(x=>({id:x.klusje_id,naam:x.klusjes?.naam||'Klusje #'+x.klusje_id,punten:x.punten,wachttijd_uren:x.wachttijd_uren})).sort((a,b)=>a.naam.localeCompare(b.naam,'nl'));renderChores();state.records=records||[];renderTaskTiles();updateChoreAvailability();const accepted=(participants||[]).filter(x=>x.status==='geaccepteerd');let scoreboard=accepted.map(p=>({id:p.gebruiker_id,name:p.profiles?.gebruikersnaam||p.profiles?.naam||'Speler',points:records.filter(r=>r.gebruiker_id===p.gebruiker_id&&!r.geannuleerd_op).reduce((sum,r)=>sum+r.punten_verdiend,0)})).sort((a,b)=>b.points-a.points);state.scoreboard=scoreboard;renderDuelHero();const names=new Map(scoreboard.map(p=>[p.id,p.name]));const activity=el('activity');if(!records.length){activity.className='empty';activity.textContent='Nog geen activiteiten';}else{activity.className='';activity.innerHTML=records.slice(0,12).map(r=>{const cancelled=!!r.geannuleerd_op;const canUndo=!competitionFinished(c)&&c.status==='actief'&&!cancelled&&r.gebruiker_id===state.user.id&&Date.now()-new Date(r.voltooid_op).getTime()<=300000;return `<div class="row ${cancelled?'cancelled-chore':''}"><div><strong>@${safe(names.get(r.gebruiker_id)||'Speler')}</strong> · ${safe(r.klusjes?.naam||'Klusje')}<p>${safe(new Date(r.voltooid_op).toLocaleString('nl-NL',{dateStyle:'medium',timeStyle:'short'}))}${cancelled?' · Geannuleerd':''}</p></div><div class="actions">${cancelled?'<span class="cancelled-tag">Geannuleerd</span>':'<span class="points">+'+r.punten_verdiend+'</span>'}${canUndo?'<button type="button" class="btn secondary small undo-btn" data-undo="'+r.id+'">Ongedaan maken</button>':''}</div></div>`;}).join('');}renderSelectedClock();}
+async function selectCompetition(id){let c=state.competitions.find(x=>x.id===id&&x.myStatus==='geaccepteerd'&&x.status!=='uitnodiging');if(!c)return;if(state.selected!==id){taskFilter='all';el('task-search').value='';el('chore-select').value='';el('task-category').value='';el('task-sort').value='category';}state.selected=id;show('selected-area',true);el('selected-title').textContent=c.naam;const [{data:participants,error:pe},records,{data:matched,error:ke},{data:periodic,error:periodicError},{data:lastDoers,error:lastDoersError}]=await Promise.all([client.from('competitie_deelnemers').select('gebruiker_id,status,profiles(gebruikersnaam,naam)').eq('competitie_id',id),fetchAllRecords(id),client.from('competitie_klusjes').select('klusje_id,punten,wachttijd_uren,klusjes(naam,categorie)').eq('competitie_id',id),client.rpc('klusjes_periodieke_status',{p_competitie_id:id}),client.rpc('klusjes_laatste_uitvoerder',{p_competitie_id:id})]);if(pe)throw pe;if(ke)throw ke;if(periodicError)throw Error('Onderhoudsgegevens niet beschikbaar: '+periodicError.message);if(lastDoersError)throw Error('Laatste uitvoerder niet beschikbaar. Voer eerst SQL v0.8.4 uit: '+lastDoersError.message);state.lastDoers=new Map((lastDoers||[]).map(r=>[Number(r.klusje_id),r]));state.selectedParticipants=(participants||[]).filter(x=>x.status==='geaccepteerd').map(x=>x.gebruiker_id);periodicStatus=new Map((periodic||[]).map(p=>[Number(p.klusje_id),p]));const sqChoreIds=new Set(state.sideQuests.map(q=>Number(q.klusje_id)));state.competitionChores=(matched||[]).filter(x=>!sqChoreIds.has(Number(x.klusje_id))).map(x=>({id:x.klusje_id,naam:x.klusjes?.naam||'Klusje #'+x.klusje_id,categorie:x.klusjes?.categorie||'Overig',punten:x.punten,wachttijd_uren:x.wachttijd_uren})).sort((a,b)=>a.naam.localeCompare(b.naam,'nl'));state.records=records||[];const categorySelect=el('task-category');const existingCategory=categorySelect.value;const categories=[...new Set(state.competitionChores.map(taskCategory))].sort((a,b)=>CHORE_CATEGORIES.indexOf(a)-CHORE_CATEGORIES.indexOf(b));categorySelect.innerHTML='<option value="">Alle categorieën</option>'+categories.map(cat=>'<option value="'+safe(cat)+'">'+safe(cat)+'</option>').join('');if(categories.includes(existingCategory))categorySelect.value=existingCategory;renderChores();renderTaskTiles();updateChoreAvailability();const accepted=(participants||[]).filter(x=>x.status==='geaccepteerd');let scoreboard=accepted.map(p=>({id:p.gebruiker_id,name:p.profiles?.gebruikersnaam||p.profiles?.naam||'Speler',points:records.filter(r=>r.gebruiker_id===p.gebruiker_id&&!r.geannuleerd_op).reduce((sum,r)=>sum+r.punten_verdiend,0)})).sort((a,b)=>b.points-a.points);state.scoreboard=scoreboard;renderDuelHero();const names=new Map(scoreboard.map(p=>[p.id,p.name]));const activity=el('activity');if(!records.length){activity.className='empty';activity.textContent='Nog geen activiteiten';}else{activity.className='';activity.innerHTML=records.slice(0,12).map(r=>{const cancelled=!!r.geannuleerd_op;const isSideQuest=state.sideQuests.some(q=>Number(q.klusje_id)===Number(r.klusje_id));const canUndo=!isSideQuest&&!competitionFinished(c)&&c.status==='actief'&&!cancelled&&r.gebruiker_id===state.user.id&&Date.now()-new Date(r.voltooid_op).getTime()<=300000;return `<div class="row ${cancelled?'cancelled-chore':''}"><div><strong>@${safe(names.get(r.gebruiker_id)||'Speler')}</strong> · ${safe((state.sideQuests.find(q=>Number(q.klusje_id)===Number(r.klusje_id))?.naam||r.klusjes?.naam||'Klusje'))}<p>${safe(new Date(r.voltooid_op).toLocaleString('nl-NL',{dateStyle:'medium',timeStyle:'short'}))}${cancelled?' · Geannuleerd':''}</p></div><div class="actions">${cancelled?'<span class="cancelled-tag">Geannuleerd</span>':'<span class="points">+'+r.punten_verdiend+'</span>'}${canUndo?'<button type="button" class="btn secondary small undo-btn" data-undo="'+r.id+'">Ongedaan maken</button>':''}</div></div>`;}).join('');}renderSelectedClock();}
 
 
 // Lichtgewicht synchronisatie zonder realtime-replicatie of extra databasebeleid.
@@ -1876,7 +2077,7 @@ async function syncUpdates(){
         if(state.isAdmin&&!el('admin-panel').classList.contains('hidden')&&state.adminTab==='competitions')await loadAdminCompetitions();
       }
     }
-    if(token===syncToken){try{await fetchBadgeRewards();}catch(err){console.warn('Badge-status tijdelijk niet beschikbaar:',err);}try{await loadCompetitionPreviews();}catch(err){console.warn('Scorepreviews konden niet worden bijgewerkt:',err);}syncStatus('Automatisch verversen actief · elke 15 sec');}
+    if(token===syncToken){try{await fetchBadgeRewards();}catch(err){console.warn('Badge-status tijdelijk niet beschikbaar:',err);}try{await loadSideQuests();}catch(err){console.warn('Side Quests tijdelijk niet beschikbaar:',err);}try{await loadCompetitionPreviews();}catch(err){console.warn('Scorepreviews konden niet worden bijgewerkt:',err);}syncStatus('Automatisch verversen actief · elke 15 sec');}
   }catch(err){
     console.warn('Automatisch verversen mislukt:',err);
     if(token===syncToken)syncStatus('Synchronisatie tijdelijk niet beschikbaar; opnieuw proberen',false);
@@ -1888,8 +2089,36 @@ window.addEventListener('online',()=>syncUpdates());
 window.addEventListener('offline',()=>syncStatus('Offline · synchronisatie gepauzeerd',false));
 
 function cooldownLabel(hours){if(hours===0)return 'Geen';if(hours%24===0)return (hours/24)+' dag'+(hours===24?'':'en');return hours+' uur';}
-async function loadAdminChores(){if(!state.isAdmin)return;const {data,error}=await client.from('klusjes').select('id,naam,punten,wachttijd_uren,frequentie_dagen,actief,categorie').order('naam');if(error)throw error;state.adminChores=data||[];renderAdminChores();}
-function renderAdminChores(){const list=el('admin-list');const query=el('admin-chore-search').value.trim().toLocaleLowerCase('nl-NL'),cat=el('admin-chore-category-filter').value;const shown=state.adminChores.filter(c=>(!cat||c.categorie===cat)&&(!query||c.naam.toLocaleLowerCase('nl-NL').includes(query)));el('admin-chore-count').textContent=shown.length+' van '+state.adminChores.length+' klusjes';if(!shown.length){list.innerHTML='<tr><td colspan="7">Geen klusjes gevonden.</td></tr>';return;}list.innerHTML=shown.map(c=>`<tr><td><strong>${safe(c.naam)}</strong></td><td>${safe(c.categorie||'Overig')}</td><td>${c.punten}</td><td>${safe(cooldownLabel(c.wachttijd_uren))}</td><td>${safe(scheduleLabel(c.frequentie_dagen))}</td><td><span class="admin-status ${c.actief?'':'off'}">${c.actief?'Actief':'Uit'}</span></td><td><button type="button" class="btn secondary small" data-admin-edit="${c.id}">Bewerken</button></td></tr>`).join('');}
+async function loadAdminChores(){if(!state.isAdmin)return;const {data,error}=await client.from('klusjes').select('id,naam,punten,wachttijd_uren,frequentie_dagen,actief,categorie').order('naam');if(error)throw error;state.adminChores=(data||[]).filter(x=>!String(x.naam||'').startsWith('[SQ '));renderAdminChores();}
+function closeAdminInlineEditor(){
+  // Hetzelfde formulier wordt teruggezet, zonder ingevulde velden te dupliceren.
+  el('admin-editor-home').appendChild(el('admin-editor-shell'));
+  el('admin-list').querySelectorAll('.admin-inline-row').forEach(row=>row.remove());
+  el('admin-list').querySelectorAll('[data-admin-edit]').forEach(button=>button.setAttribute('aria-expanded','false'));
+  el('admin-list').querySelectorAll('.admin-row-active').forEach(row=>row.classList.remove('admin-row-active'));
+}
+function dockAdminEditor(id){
+  closeAdminInlineEditor();
+  const button=[...el('admin-list').querySelectorAll('[data-admin-edit]')].find(b=>Number(b.dataset.adminEdit)===Number(id));
+  if(!button)return null;
+  const row=button.closest('tr');
+  const detail=document.createElement('tr');detail.className='admin-inline-row';detail.dataset.editorFor=String(id);
+  const cell=document.createElement('td');cell.colSpan=7;
+  detail.appendChild(cell);row.after(detail);cell.appendChild(el('admin-editor-shell'));
+  row.classList.add('admin-row-active');button.setAttribute('aria-expanded','true');
+  return detail;
+}
+function renderAdminChores(){
+  const list=el('admin-list');
+  // Laat het formulier nooit achter in een rij die door herladen/filteren verdwijnt.
+  closeAdminInlineEditor();
+  const query=el('admin-chore-search').value.trim().toLocaleLowerCase('nl-NL'),cat=el('admin-chore-category-filter').value;
+  const shown=state.adminChores.filter(c=>(!cat||c.categorie===cat)&&(!query||c.naam.toLocaleLowerCase('nl-NL').includes(query)));
+  el('admin-chore-count').textContent=shown.length+' van '+state.adminChores.length+' klusjes';
+  if(!shown.length){list.innerHTML='<tr><td colspan="7">Geen klusjes gevonden.</td></tr>';if(state.editingChore!==null)resetAdminForm();return;}
+  list.innerHTML=shown.map(c=>`<tr><td><strong>${safe(c.naam)}</strong></td><td>${safe(c.categorie||'Overig')}</td><td>${c.punten}</td><td>${safe(cooldownLabel(c.wachttijd_uren))}</td><td>${safe(scheduleLabel(c.frequentie_dagen))}</td><td><span class="admin-status ${c.actief?'':'off'}">${c.actief?'Actief':'Uit'}</span></td><td><button type="button" class="btn secondary small" data-admin-edit="${c.id}" aria-expanded="false">Bewerken</button></td></tr>`).join('');
+  if(state.editingChore!==null&&!dockAdminEditor(state.editingChore))resetAdminForm();
+}
 
 function setAdminTab(tab){
   state.adminTab=tab;
@@ -1925,8 +2154,25 @@ function renderAdminCompetitions(){
     return `<article class="admin-competition"><div class="admin-competition-head"><h4>${safe(c.competitie_naam)} <span class="hint">#${c.competitie_id}</span></h4><span class="admin-status ${active?'':'off'}">${status}</span></div><div class="admin-competition-meta">Duur: ${c.duur_dagen} ${c.duur_dagen===1?'dag':'dagen'} · Start: ${safe(adminDate(c.start_op))} · Einde: ${safe(adminDate(c.eindigt_op))}</div><div class="admin-competition-players">${players.map(d=>`<div class="row"><span><strong>@${safe(d.gebruikersnaam||'Onbekend')}</strong> <small>(${safe(d.status||'')})</small></span><strong>${Number(d.punten)||0} punten</strong></div>`).join('')||'<div class="hint">Geen deelnemers</div>'}</div><details class="admin-chores-details" data-admin-chores="${c.competitie_id}"><summary>Geselecteerde klusjes bekijken</summary><div class="admin-chores-content" data-admin-chores-content="${c.competitie_id}"><p class="hint">Open om de geselecteerde klusjes te laden.</p></div></details><details class="admin-chores-details" data-admin-records="${c.competitie_id}"><summary>Registraties corrigeren</summary><div class="admin-chores-content" data-admin-records-content="${c.competitie_id}"><p class="hint">Open om uitvoeringen te bekijken.</p></div></details>${active?`<div class="admin-competition-actions"><div class="field"><label for="admin-end-${c.competitie_id}">Nieuwe einddatum en tijd</label><input type="datetime-local" id="admin-end-${c.competitie_id}" value="${adminDateInput(c.eindigt_op)}" required></div><button type="button" class="btn secondary small" data-admin-end="${c.competitie_id}">Einddatum opslaan</button><button type="button" class="btn danger small" data-admin-finish="${c.competitie_id}">Nu beëindigen</button></div>`:''}</article>`;
   }).join('');
 }
-function resetAdminForm(){state.editingChore=null;el('admin-form').reset();el('admin-points').value='10';el('admin-cooldown').value='24';el('admin-frequency').value='';el('admin-category').value='Overig';el('admin-active').value='true';el('admin-form-title').textContent='Nieuw klusje';el('admin-save').textContent='Klusje toevoegen';show('admin-cancel',false);}
-function editAdminChore(id){const c=state.adminChores.find(x=>x.id===id);if(!c)return;state.editingChore=id;el('admin-name').value=c.naam;el('admin-points').value=c.punten;el('admin-cooldown').value=c.wachttijd_uren;el('admin-frequency').value=String(c.frequentie_dagen??'');el('admin-category').value=c.categorie||'Overig';el('admin-active').value=String(c.actief);el('admin-form-title').textContent='Klusje bewerken';el('admin-save').textContent='Wijzigingen opslaan';show('admin-cancel',true);el('admin-form').scrollIntoView({behavior:'smooth',block:'center'});}
+function resetAdminForm(){
+  closeAdminInlineEditor();
+  state.editingChore=null;
+  el('admin-form').reset();el('admin-points').value='10';el('admin-cooldown').value='24';
+  el('admin-frequency').value='';el('admin-category').value='Overig';el('admin-active').value='true';
+  el('admin-form-title').textContent='Nieuw klusje';el('admin-save').textContent='Klusje toevoegen';show('admin-cancel',false);
+}
+function editAdminChore(id){
+  if(state.editingChore===id){resetAdminForm();return;}
+  const c=state.adminChores.find(x=>Number(x.id)===Number(id));if(!c)return;
+  state.editingChore=id;
+  el('admin-name').value=c.naam;el('admin-points').value=c.punten;el('admin-cooldown').value=c.wachttijd_uren;
+  el('admin-frequency').value=String(c.frequentie_dagen??'');el('admin-category').value=c.categorie||'Overig';el('admin-active').value=String(c.actief);
+  el('admin-form-title').textContent='Klusje bewerken: '+c.naam;
+  el('admin-save').textContent='Wijzigingen opslaan';show('admin-cancel',true);
+  const detail=dockAdminEditor(id);
+  // Alleen scrollen als het formulier buiten het scherm valt; geen sprong naar de pagina-onderkant.
+  if(detail)detail.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
 
 el('admin-toggle').addEventListener('click',async()=>withButton(el('admin-toggle'),async()=>{if(!state.isAdmin)return;if(currentView==='admin'){navigate('account');return;}navigate('admin');setAdminTab(state.adminTab);if(state.adminTab==='competitions')await loadAdminCompetitions();else if(state.adminTab==='chores')await loadAdminChores();else if(state.adminTab==='users')await loadAdminUsers();else await loadSystemStatus();}));
 let systemStatus=null;
@@ -2199,19 +2445,20 @@ el('home-all-competitions').addEventListener('click',()=>navigate('competitions'
 el('home-challenge-link').addEventListener('click',()=>{navigate('competitions');setCompetitionSubpage('new');});
 el('back-to-competitions').addEventListener('click',()=>{state.selected=null;show('selected-area',false);setCompetitionSubpage('matches');window.scrollTo({top:0,behavior:'instant'});});
 el('competitions').addEventListener('click',async e=>{const b=e.target.closest('[data-open]');if(!b)return;await withButton(b,()=>openCompetitionDetails(Number(b.dataset.open)));});
-el('chores-priority').addEventListener('click',e=>{const b=e.target.closest('[data-priority-chore]');if(!b||b.disabled)return;taskFilter='all';el('task-search').value='';el('chore-select').value=b.dataset.priorityChore;renderTaskTiles();updateChoreAvailability();el('task-tiles').scrollIntoView({behavior:'smooth',block:'center'});});
+el('chores-priority').addEventListener('click',e=>{const b=e.target.closest('[data-priority-chore]');if(!b||b.disabled)return;taskFilter='all';el('task-search').value='';el('chore-select').value=b.dataset.priorityChore;renderTaskTiles();updateChoreAvailability();panelRowScroll(b.dataset.priorityChore);});
+function panelRowScroll(id){const node=el('task-tiles').querySelector('[data-chore-id="'+Number(id)+'"]');if(node)node.scrollIntoView({behavior:'smooth',block:'center'});}
 el('chore-select').addEventListener('change',()=>{renderTaskTiles();updateChoreAvailability();});
 el('task-tiles').addEventListener('click',event=>{
-  const tile=event.target.closest('[data-chore-id]');if(!tile||tile.disabled)return;
+  if(event.target.closest('[data-sq-expand],[data-sq-claim]')){handleSideQuestAction(event);return;}
+  const tile=event.target.closest('[data-chore-id]');if(!tile)return;
   const select=el('chore-select');const id=String(tile.dataset.choreId);
   select.value=select.value===id?'':id;
   renderTaskTiles();updateChoreAvailability();
 });
 document.querySelectorAll('[data-task-filter]').forEach(button=>button.addEventListener('click',()=>{taskFilter=button.dataset.taskFilter;renderTaskTiles();}));
 el('task-search').addEventListener('input',renderTaskTiles);
-// Bij een wisseling tussen 2, 3 en 4 kolommen blijft het bevestigingsblok onder de juiste rij.
-let taskGridColumnCount=window.innerWidth>=1130?4:window.innerWidth>=760?3:2;
-window.addEventListener('resize',()=>{const next=window.innerWidth>=1130?4:window.innerWidth>=760?3:2;if(next!==taskGridColumnCount){taskGridColumnCount=next;if(el('chore-select').value)renderTaskTiles();}});
+el('task-category').addEventListener('change',()=>{el('chore-select').value='';renderTaskTiles();updateChoreAvailability();});
+el('task-sort').addEventListener('change',renderTaskTiles);
 setInterval(tickCountdowns,1000);
 el('complete-chore').addEventListener('click',async()=>{await withButton(el('complete-chore'),async()=>{if(!state.selected)throw Error('Selecteer eerst een competitie.');if(!getChoreAvailability().enabled)throw Error(getChoreAvailability().text);const id=Number(el('chore-select').value);if(!id)throw Error('Selecteer eerst een klusje.');const {error}=await client.rpc('klusje_voltooien',{p_competitie_id:state.selected,p_klusje_id:id});if(error)throw error;await selectCompetition(state.selected);msg('Klusje voltooid! Je punten zijn toegevoegd.','success');});});
 bootstrap().catch(e=>{show('loading',false);msg(errorText(e));});
@@ -2228,7 +2475,7 @@ async function checkAppVersion(){
     if(!response.ok) return;
     const remote=await response.json();
     const newest=typeof remote.version==='string'?remote.version.trim():'';
-    if(!/^v\d+\.\d+\.\d+-alpha$/.test(newest) || newest===APP_VERSION) return;
+    if(!/^v\d+\.\d+\.\d+-(?:alpha|beta)$/.test(newest) || newest===APP_VERSION) return;
     // Maximaal één automatische poging per doelversie per 2 minuten,
     // om herlaadlussen bij vertraagde GitHub Pages deployments te voorkomen.
     const key='klusjes-oorlog-update-attempt';
